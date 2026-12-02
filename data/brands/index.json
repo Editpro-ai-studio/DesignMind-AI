@@ -7506,12 +7506,18 @@
  },
  "familiar": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 1200
   },
   "via": "shopify",
   "kidsCollections": [
+   "Baby - 02119FW35",
+   "Baby - 02119FW36",
+   "Baby - 02119FW37",
+   "Baby - 02119FW38",
+   "Baby - 02119FW39",
+   "Baby - 02119FW40",
    "Baby - 02119FW41",
    "Baby - 02119FW42",
    "Baby - 02119FW43",
@@ -7563,6 +7569,16 @@
    "CATEGORY - KIDS",
    "Fall baby wear",
    "fall winter baby wear",
+   "Kids - 0118fw47",
+   "Kids - 0118fw48",
+   "Kids - 0118fw49",
+   "Kids - 0118fw50",
+   "Kids - 0118fw51",
+   "Kids - 0118fw52",
+   "Kids - 0118fw53",
+   "Kids - 0118fw54",
+   "Kids - 0118fw55",
+   "Kids - 0118fw56",
    "Kids - 0118fw57",
    "Kids - 0118fw58",
    "Kids - 0118fw59",
@@ -7617,6 +7633,18 @@
    "Kids - 0119fw09",
    "Kids - 0119fw10",
    "Kids - 0119fw11",
+   "New born - 0221FW36",
+   "New born - 0221FW37",
+   "New born - 0221FW38",
+   "New born - 0221FW39",
+   "New born - 0221FW40",
+   "New born - 0221FW41",
+   "New born - 0221FW42",
+   "New born - 0221FW43",
+   "New born - 0221FW44",
+   "New born - 0221FW45",
+   "New born - 0221FW46",
+   "New born - 0221FW47",
    "New born - 0221FW50",
    "New born - 0221FW51",
    "New born - 0221FW52",
@@ -7663,7 +7691,7 @@
  },
  "miki-house": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 1200
   },
@@ -7708,27 +7736,27 @@
  },
  "comme-des-garcons": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "yohji-yamamoto": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "gu": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mina-perhonen": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "issey-miyake": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "other": 600,
    "men": 23
@@ -7738,22 +7766,22 @@
  },
  "kapital": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "visvim": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "united-arrows": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "journal-standard": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "sacai": {
@@ -7765,14 +7793,16 @@
    "other": 37
   },
   "via": "shopify",
-  "kidsCollections": []
+  "kidsCollections": [],
+  "stale": true,
+  "lastError": "site blocks automatic reading or has no readable product list"
  },
  "sousou": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "other": 600,
-   "kids": 27,
+   "kids": 26,
    "men": 2
   },
   "via": "shopify",
@@ -7786,30 +7816,30 @@
  },
  "uniqlo": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "muji": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "home": 400,
    "other": 600,
-   "men": 811,
-   "women": 807,
-   "kids": 5
+   "home": 400,
+   "men": 814,
+   "women": 805,
+   "kids": 6
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "beams": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "men": 1000,
-   "kids": 207,
-   "women": 547,
-   "other": 197
+   "kids": 196,
+   "women": 530,
+   "other": 147
   },
   "via": "shopify",
   "kidsCollections": [
@@ -7823,24 +7853,24 @@
  },
  "tsumori-chisato": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "petit-main": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hakka-kids": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "neighborhood": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "men": 339
+   "men": 383
   },
   "via": "shopify",
   "kidsCollections": [
@@ -7850,29 +7880,29 @@
  },
  "branshes": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "snidel": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 157
+   "women": 168
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "nishimatsuya": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "earth-music-and-ecology": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 584,
-   "kids": 5
+   "women": 594,
+   "kids": 6
   },
   "via": "sitemap",
   "kidsCollections": []
