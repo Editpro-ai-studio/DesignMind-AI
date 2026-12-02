@@ -6924,50 +6924,50 @@
  },
  "jacadi": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "okaidi": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "kiabi": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "chanel": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "louis-vuitton": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hermes": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "saint-laurent": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "sezane": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bonpoint": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 976,
-   "kids": 137
+   "women": 977,
+   "kids": 138
   },
   "via": "shopify",
   "kidsCollections": [
@@ -6998,7 +6998,7 @@
  },
  "balmain": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 578,
    "men": 378,
@@ -7009,11 +7009,11 @@
  },
  "cyrillus": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 464,
-   "men": 575,
-   "kids": 1000,
+   "kids": 979,
+   "men": 618,
+   "women": 444,
    "other": 275
   },
   "via": "shopify",
@@ -7045,14 +7045,14 @@
  },
  "jacquemus": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "isabel-marant": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 1198,
+   "women": 1213,
    "men": 251,
    "other": 370
   },
@@ -7061,33 +7061,32 @@
  },
  "kenzo": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "claudie-pierlot": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 2,
-   "women": 597
+   "women": 71
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "maje": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 95
+   "women": 97
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "rouje": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 731,
+   "women": 642,
    "kids": 2
   },
   "via": "shopify",
@@ -7095,33 +7094,32 @@
  },
  "ba-and-sh": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "zadig-and-voltaire": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "a-p-c": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "men": 72,
    "other": 600,
-   "kids": 8
+   "men": 62,
+   "kids": 7
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "ami-paris": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 44,
-   "men": 559,
-   "women": 122,
-   "other": 18
+   "men": 597,
+   "women": 144,
+   "kids": 44
   },
   "via": "shopify",
   "kidsCollections": [
@@ -7130,27 +7128,27 @@
  },
  "dior": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "other": 579,
-   "kids": 5
+   "other": 544,
+   "kids": 1
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "chloe": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 222,
-   "other": 82
+   "other": 90
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "petit-bateau": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "men": 15,
    "kids": 174,
@@ -7162,25 +7160,25 @@
  },
  "sandro": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 200,
-   "men": 336
+   "women": 98,
+   "men": 151
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "catimini": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "tartine-et-chocolat": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 1200,
-   "women": 3,
+   "women": 4,
    "men": 1
   },
   "via": "shopify",
@@ -7188,7 +7186,7 @@
    "Accessoires|Enfant fille",
    "Accessoires|Enfant garçon",
    "Baby Ride|Collaboration",
-   "Cardigans - Gilets|enfant fille",
+   "Cardigan et Gilet Fille",
    "Cardigans - Pulls - Sweats|Enfant fille",
    "Chaussures|enfant fille",
    "Chaussures|enfant garçon",
@@ -7238,15 +7236,19 @@
  },
  "sergent-major": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 1200,
-   "women": 4,
-   "men": 6
+   "men": 3,
+   "women": 2
   },
   "via": "shopify",
   "kidsCollections": [
    "Anteprima - Bambino",
+   "Baby Sale",
+   "Baby-Jungen Sale",
+   "Baby-Mädchen Sale",
+   "Newborn Sale",
    "Pre Rebajas - Bebé Niño",
    "Pre Rebajas - Niño",
    "Rebajas - Bebé Niño",
@@ -7258,12 +7260,12 @@
  },
  "vertbaudet": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "du-pareil-au-meme": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 1200
   },
@@ -7272,7 +7274,6 @@
    "Anteprima - Bambino",
    "Anteprima - Pigiama da bambino",
    "Anteprima -bambino & bambina",
-   "Ausverkauf | BABY MÄDCHEN",
    "Ausverkauf| BABY JUNGE",
    "Avant-premières | Pyjamas Enfant",
    "Chaussettes enfant",
@@ -7287,10 +7288,10 @@
  },
  "bonton": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 792,
-   "other": 581,
+   "other": 339,
+   "kids": 352,
    "home": 1,
    "women": 3
   },
@@ -7343,11 +7344,11 @@
  },
  "louise-misha": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 526,
-   "kids": 500,
-   "other": 203
+   "kids": 406,
+   "women": 384,
+   "other": 197
   },
   "via": "shopify",
   "kidsCollections": [
@@ -7383,7 +7384,6 @@
    "Cream floral haven",
    "Cérémonie [new co, enfant, fille]",
    "Cérémonie [SS26, Baby]",
-   "Cérémonie [SS26, Kids]",
    "Cérémonie Kids",
    "Cérémonie kids & babies [Drop 6, S25]",
    "Cérémonie kids [Drop 6, S25]",
@@ -7412,6 +7412,7 @@
    "Fille [new co, enfant, fille]",
    "FW26 Baby",
    "Fête des Pères",
+   "Fêtes [SS26, Kids]",
    "FW26 Kids",
    "Garçon [Avant-premières, enfant, garçon]",
    "Garçon [Dernières chances, enfant, garçon]",
@@ -7458,22 +7459,22 @@
  },
  "emile-et-ida": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 415,
-   "women": 454
+   "kids": 156,
+   "women": 192
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "agnes-b": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "promod": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 23,
    "women": 577
@@ -7483,7 +7484,7 @@
  },
  "sessun": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 517
   },
@@ -7492,13 +7493,13 @@
  },
  "souleiado": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 4,
-   "men": 24,
-   "women": 80,
-   "other": 198,
-   "home": 294
+   "men": 33,
+   "women": 66,
+   "other": 201,
+   "home": 296
   },
   "via": "sitemap",
   "kidsCollections": []
