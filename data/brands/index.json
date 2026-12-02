@@ -8944,7 +8944,7 @@
  },
  "shushu-tong": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "shein": {
@@ -8963,9 +8963,9 @@
  },
  "peacebird": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 1181,
+   "women": 1226,
    "men": 1000,
    "kids": 1,
    "other": 1
@@ -8975,7 +8975,7 @@
  },
  "commense": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 1500
   },
@@ -8984,21 +8984,21 @@
  },
  "li-ning": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "semir": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "urban-revivo": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "other": 8,
-   "men": 245,
+   "men": 248,
    "women": 1500,
+   "other": 7,
    "kids": 1
   },
   "via": "shopify",
@@ -9006,12 +9006,12 @@
  },
  "icicle": {
   "status": "error",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "Invalid URL"
  },
  "jnby": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 1500
   },
@@ -9082,12 +9082,12 @@
  },
  "angel-chen": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mo-and-co": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 1500
   },
@@ -9096,7 +9096,7 @@
  },
  "feng-chen-wang": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 114,
    "men": 265,
@@ -9107,26 +9107,26 @@
  },
  "ms-min": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "shiatzy-chen": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "uma-wang": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bosideng": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 22,
-   "men": 175,
-   "women": 179,
+   "men": 167,
+   "kids": 21,
+   "women": 168,
    "other": 11
   },
   "via": "shopify",
@@ -9144,35 +9144,36 @@
    "Kids' Lightweight Down Jackets",
    "Kids' Multi-Layer System",
    "Kids' Sun Protection Clothing",
-   "Kids' T-shirts / Tops"
+   "Kids' T-shirts / Tops",
+   "Top Picks – Kids"
   ]
  },
  "cider": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 1,
+   "kids": 2,
    "men": 1,
-   "women": 403
+   "women": 228
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "balabala": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 223
+   "kids": 210
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "halara": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 8,
-   "women": 184
+   "women": 166
   },
   "via": "sitemap",
   "kidsCollections": []
