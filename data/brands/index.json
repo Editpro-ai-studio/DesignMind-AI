@@ -8067,26 +8067,26 @@
  },
  "jaypore": {
   "status": "error",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "URI malformed"
  },
  "firstcry": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "anokhi": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "house-of-masaba": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 53,
-   "men": 451,
-   "women": 420
+   "men": 450,
+   "women": 415,
+   "kids": 57
   },
   "via": "shopify",
   "kidsCollections": [
@@ -8096,22 +8096,22 @@
  },
  "w-for-woman": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 1500,
-   "men": 25
+   "men": 21
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "nicobar": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "men": 556,
+   "women": 1404,
    "other": 600,
+   "men": 556,
    "home": 400,
-   "women": 1423,
    "kids": 5
   },
   "via": "shopify",
@@ -8123,10 +8123,10 @@
  },
  "okhai": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "other": 600,
-   "kids": 775,
+   "kids": 827,
    "women": 1500,
    "men": 219
   },
@@ -8146,9 +8146,9 @@
  },
  "bunaai": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 252,
+   "women": 255,
    "men": 5
   },
   "via": "shopify",
@@ -8156,11 +8156,11 @@
  },
  "suta": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 1500,
-   "men": 155,
-   "kids": 88
+   "kids": 90,
+   "men": 155
   },
   "via": "shopify",
   "kidsCollections": [
@@ -8178,12 +8178,12 @@
  },
  "good-earth": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "global-desi": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 5
   },
@@ -8192,16 +8192,16 @@
  },
  "ritu-kumar": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "libas": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 1500,
-   "kids": 31,
-   "men": 46
+   "kids": 32,
+   "men": 49
   },
   "via": "shopify",
   "kidsCollections": [
@@ -8226,59 +8226,59 @@
  },
  "biba": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "other": 122,
-   "kids": 72,
-   "women": 247
+   "other": 110,
+   "kids": 78,
+   "women": 246
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "sabyasachi": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "manyavar": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 162,
-   "men": 197,
-   "women": 162
+   "men": 195,
+   "women": 164
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "tarun-tahiliani": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 697,
-   "other": 320,
-   "men": 329
+   "men": 331,
+   "women": 689,
+   "other": 322
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "manish-malhotra": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
+   "other": 600,
    "men": 373,
-   "women": 866,
-   "other": 600
+   "women": 865
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "raw-mango": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 1002,
-   "kids": 63
+   "women": 1009,
+   "kids": 64
   },
   "via": "shopify",
   "kidsCollections": [
@@ -8287,9 +8287,9 @@
  },
  "payal-singhal": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 1359,
+   "women": 1356,
    "men": 266,
    "kids": 59
   },
@@ -8309,12 +8309,12 @@
  },
  "taneira": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "torani": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "men": 732,
    "women": 1500,
@@ -8330,12 +8330,12 @@
  },
  "kalki-fashion": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 1500,
    "other": 600,
-   "men": 1000,
-   "kids": 231
+   "kids": 233,
+   "men": 1000
   },
   "via": "shopify",
   "kidsCollections": [
@@ -8358,10 +8358,10 @@
  },
  "aurelia": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 1500,
-   "kids": 41
+   "kids": 40
   },
   "via": "shopify",
   "kidsCollections": [
@@ -8370,12 +8370,12 @@
  },
  "tasva": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "raymond": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "men": 1000
   },
@@ -8384,20 +8384,20 @@
  },
  "soch": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hopscotch": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "anita-dongre": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "men": 188,
-   "women": 206,
+   "men": 189,
+   "women": 205,
    "other": 205
   },
   "via": "sitemap",
@@ -8405,22 +8405,22 @@
  },
  "and": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 556
+   "women": 559
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "fabindia": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "men": 1000,
+   "other": 145,
+   "women": 1500,
    "home": 400,
-   "other": 62,
-   "kids": 1200,
-   "women": 1500
+   "men": 1000,
+   "kids": 1200
   },
   "via": "shopify",
   "kidsCollections": [
@@ -8550,6 +8550,7 @@
    "Leggings for Girls on Sale",
    "Lehenga Choli for Girls",
    "Lehenga Choli for Girls on Sale",
+   "Nehru Jackets & Jackets for Boys on Sale",
    "Nehru Jackets for Boys",
    "New Arrivals for Kids",
    "New Churidars, Pyjamas & Dhotis for Boys",
@@ -8560,7 +8561,7 @@
  },
  "indya": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 39,
    "men": 261,
