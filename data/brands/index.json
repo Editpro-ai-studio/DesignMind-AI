@@ -9819,32 +9819,32 @@
  },
  "esprit": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "sanetta": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hugo-boss": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "jako-o": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "jil-sander": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "escada": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 160
   },
@@ -9853,31 +9853,31 @@
  },
  "closed": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "gerry-weber": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "tom-tailor": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "opus": {
   "status": "unreachable",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site did not respond"
  },
  "marc-o-polo": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 246,
-   "men": 121,
-   "women": 216,
+   "kids": 247,
+   "men": 123,
+   "women": 213,
    "other": 17
   },
   "via": "sitemap",
@@ -9885,22 +9885,22 @@
  },
  "marc-cain": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "riani": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "armedangels": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "other": 600,
    "men": 1000,
    "women": 1500,
-   "kids": 7
+   "kids": 6
   },
   "via": "shopify",
   "kidsCollections": [
@@ -9911,37 +9911,37 @@
  },
  "street-one": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lala-berlin": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "cecil": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hessnatur": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "living-crafts": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "engel-natur": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bellybutton": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 1200
   },
@@ -9994,46 +9994,46 @@
  },
  "sense-organics": {
   "status": "website",
-  "checked": "2026-11-25",
-  "reason": "site asks not to be read automatically (robots.txt)"
+  "checked": "2026-12-02",
+  "reason": "site blocks automatic reading or has no readable product list"
  },
  "steiff-kids": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "blutsgeschwister": {
   "status": "unreachable",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site did not respond"
  },
  "comma": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 593
+   "women": 600
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "bogner": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 127,
-   "women": 264,
-   "men": 200
+   "women": 270,
+   "men": 181
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "s-oliver": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 346,
-   "men": 138,
-   "kids": 114
+   "women": 351,
+   "men": 136,
+   "kids": 109
   },
   "via": "sitemap",
   "kidsCollections": []
