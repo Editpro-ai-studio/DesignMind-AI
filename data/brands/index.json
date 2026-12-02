@@ -6177,20 +6177,20 @@
  },
  "max-mara": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "missoni": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "emilio-pucci": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 807,
-   "kids": 181,
+   "women": 805,
+   "kids": 189,
    "men": 4
   },
   "via": "shopify",
@@ -6201,22 +6201,22 @@
  },
  "benetton": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 1200,
-   "men": 659,
    "other": 600,
-   "women": 11
+   "kids": 1200,
+   "men": 527,
+   "women": 9
   },
   "via": "shopify",
   "kidsCollections": [
    "Accessori da bambino",
    "Accessori e scarpe da bambino",
-   "Accessori e scarpe da bambino articoli in offerta",
+   "Accessori e scarpe da bambino Cyber Monday",
    "Accessori per baby",
-   "Accessori per baby articoli in offerta",
+   "Accessori per baby Cyber Monday",
+   "Baby promo maglieria & velluto",
    "Back to School Kids",
-   "Bambina (4-14 anni)",
    "Bambina (6-14 anni)",
    "Bambino (6-14 anni)",
    "Basic Shirts and Polo Shirts Kid Boy",
@@ -6233,7 +6233,7 @@
    "Bimba (1-6 anni)",
    "Bimbo (1-6 anni)",
    "Body e tutine per baby",
-   "Body e tutine per baby articoli in offerta",
+   "Body e tutine per baby Cyber Monday",
    "Borse e zainetti da bambino",
    "Camicie e polo basiche da bambino (6-14 anni)",
    "Capispalla basici da bambina (6 - 14 anni)",
@@ -6243,10 +6243,14 @@
    "Cappelli e berretti da bambino",
    "Cappotti e giacche da bambino",
    "Cappotti e piumini per baby",
-   "Cappotti e piumini per baby articoli in offerta",
+   "Cappotti e piumini per baby Cyber Monday",
    "Capsule Benetton Rugby per Bambini",
    "Cinture da bambino",
-   "Hello Kitty",
+   "Cyber Monday baby 0-18 mesi",
+   "Cyber Monday bambina 6-14 anni",
+   "Cyber Monday bambino 6-14 anni",
+   "Cyber Monday bimba 1-6 anni",
+   "Cyber Monday bimbo 1-6 anni",
    "I nostri Basici baby (0-18 mesi)",
    "Intimo Basico Bambino (6 - 14 anni)",
    "Look Esotici",
@@ -6294,17 +6298,21 @@
    "Vacanze in città bimba 1-6 anni",
    "Vacanze in città bimbo 1-6 anni",
    "Vestiti per baby",
-   "Vestiti per baby articoli in offerta",
+   "Vestiti per baby Cyber Monday",
    "Abbigliamento Bambini Looney Tunes",
    "Abbigliamento Denim per Bambini",
    "Abbigliamento Looney Tunes Bambino 6-14 anni",
-   "Articoli in offerta baby 0-18 mesi",
-   "Articoli in offerta bambini",
+   "Bambina (4-14 anni)",
+   "Bambina promo maglieria & velluto",
    "BAMBINI",
+   "Bambini promo maglieria & velluto",
    "Bambino (6-14 Anni)",
+   "Bambino promo maglieria & velluto",
    "Best Sellers bambini",
+   "Bimba promo maglieria & velluto",
+   "Bimbo promo maglieria & velluto | Benetton",
    "Cappotti e giubbotti da bambino",
-   "Cappotti e giubbotti da bambino articoli in offerta",
+   "Cappotti e giubbotti da bambino Cyber Monday",
    "Collezione Lino per Baby (0 - 18 mesi)",
    "Collezione Lino per Bambini",
    "Collezione Lino per Bambino (6 - 14 anni)",
@@ -6312,9 +6320,11 @@
    "Colori Pastello bambini ",
    "Costumi Bambina e Beachwear",
    "Costumi Bambino e Beachwear",
+   "Cyber Monday bambini",
    "Felpe con cappuccio da bambino",
    "Giubbini da bambino",
    "Giubbotti e giubbini da bambino",
+   "Hello Kitty",
    "I look dell’estate bambini",
    "Jean's West bambina 6-14 anni",
    "Jean's West bambini",
@@ -6349,14 +6359,10 @@
    "Vacanze al mare bambini",
    "Vacanze in città bambini",
    "Abiti in cotone biologico per baby",
-   "Articoli in offerta bambina 6-14 anni",
-   "Articoli in offerta bambino 6-14 anni",
-   "Articoli in offerta bimba 1-6 anni",
-   "Articoli in offerta bimbo 1-6 anni",
    "Baby (0-18 mesi)",
    "Camicie da bambino",
    "Camicie e polo per baby",
-   "Camicie e polo per baby articoli in offerta",
+   "Camicie e polo per baby Cyber Monday",
    "Collezione Peanuts bambino 6-14 anni",
    "Colori Pastello baby 0-18 mesi",
    "Colori Pastello bambina 6-14 anni",
@@ -6364,7 +6370,7 @@
    "Colori Pastello bimba 1-6 anni",
    "Colori Pastello bimbo 1-6 anni",
    "Completini e salopette per baby",
-   "Completini e salopette per baby articoli in offerta",
+   "Completini e salopette per baby Cyber Monday",
    "Giubbotti da bambino",
    "I look dell’estate bambina 6-14 anni",
    "I look dell’estate bambino 6-14 anni",
@@ -6377,11 +6383,10 @@
    "Look per i centri estivi Bambina (6 - 14 Anni)",
    "Look per i centri estivi Bambino (6 - 14 Anni)",
    "Look per i centri estivi Bimbo (1 - 6 Anni)",
-   "Maglie da bambino",
    "Maglie e maglioncini per baby",
-   "Maglie e maglioncini per baby articoli in offerta",
+   "Maglie e maglioncini per baby Cyber Monday",
    "Maglie e maglioni da bambino",
-   "Maglie e maglioni da bambino articoli in offerta",
+   "Maglie e maglioni da bambino Cyber Monday",
    "Nuovi Arrivi Felpe e tute da bambino",
    "Nuovi Arrivi Intimo e pigiami da bambino",
    "Nuovi Arrivi Pantaloni e jeans da bambino",
@@ -6394,14 +6399,14 @@
    "Paul Frank for kid boy 1-6 years",
    "Pigiami da bambino",
    "Piumini da bambino",
-   "Piumini da bambino articoli in offerta",
+   "Piumini da bambino Cyber Monday",
    "Piumini imbottiti da bambino",
    "Piumini smanicati da bambino",
    "Polo a manica corta da bambino",
    "Polo a manica corta da bambino",
    "Polo da bambino",
    "Polo da bambino",
-   "Polo da bambino articoli in offerta",
+   "Polo da bambino Cyber Monday",
    "Scarpe da bambino",
    "Sciarpe da bambino",
    "Stranger Colors of Benetton bambini",
@@ -6411,45 +6416,47 @@
  },
  "gucci": {
   "status": "unreachable",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site did not respond"
  },
  "versace": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "dolce-and-gabbana": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "etro": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "marni": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "moschino": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
+   "women": 471,
    "men": 273,
-   "kids": 175,
-   "women": 462
+   "kids": 177
   },
   "via": "shopify",
   "kidsCollections": [
    "Bambino",
    "Bambino e Ragazzo | 4-14 Anni",
    "Black Friday Moschino 2026: Bambini",
+   "Children's Family & Friends",
    "Neonato e Bambino | 0-3 Anni",
    "Regali Bambino",
    "Saldi Accessori per neonati",
+   "Saldi Bambino",
    "Saldi Bambino",
    "Saldi Bambino (4-8 Anni)",
    "Saldi Neonata",
@@ -6463,14 +6470,15 @@
    "Saldi Scarpe da neonato",
    "Saldi Scarpe da Ragazza",
    "Saldi Scarpe da Ragazzo",
+   "Private Sales Baby Kid Teen",
    "SINGLE DAYS BABY KID TEEN"
   ]
  },
  "monnalisa": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 66
+   "kids": 108
   },
   "via": "shopify",
   "kidsCollections": [
@@ -6772,21 +6780,21 @@
  },
  "zegna": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "brunello-cucinelli": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "twinset": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "other": 600,
    "women": 1,
-   "kids": 102,
+   "kids": 101,
    "men": 6
   },
   "via": "shopify",
@@ -6794,26 +6802,26 @@
  },
  "liu-jo": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "ovs": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "men": 46,
-   "women": 33,
-   "other": 239,
-   "kids": 279
+   "kids": 319,
+   "men": 90,
+   "women": 134,
+   "other": 57
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "pinko": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 1204,
+   "women": 1226,
    "kids": 13
   },
   "via": "shopify",
@@ -6821,29 +6829,28 @@
  },
  "giorgio-armani": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 71,
-   "men": 177,
-   "women": 145,
-   "other": 206
+   "men": 343,
+   "women": 186
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "elisabetta-franchi": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "patrizia-pepe": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "motivi": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 600
   },
@@ -6852,54 +6859,54 @@
  },
  "piccola-ludo": {
   "status": "unreachable",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site did not respond"
  },
  "alberta-ferretti": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 666
+   "women": 668
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "valentino": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 48,
-   "men": 93,
-   "women": 374,
-   "other": 59
+   "kids": 56,
+   "men": 84,
+   "women": 375,
+   "other": 71
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "il-gufo": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 193
+   "kids": 318
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "prada": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 10,
-   "men": 92,
-   "other": 438,
-   "women": 60
+   "men": 83,
+   "women": 116,
+   "other": 391
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "simonetta": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 594
   },
@@ -6908,11 +6915,9 @@
  },
  "prenatal": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 584,
-   "women": 7,
-   "men": 6
+   "women": 1
   },
   "via": "sitemap",
   "kidsCollections": []
