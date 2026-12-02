@@ -3248,44 +3248,42 @@
  },
  "modanisa": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "koton": {
   "status": "catalogue",
-  "checked": "2026-11-18",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 2,
-   "men": 2,
-   "women": 1,
-   "other": 1
+   "kids": 181,
+   "men": 86,
+   "women": 290,
+   "other": 43
   },
   "via": "sitemap",
-  "kidsCollections": [],
-  "stale": true,
-  "lastError": "site blocks automatic reading or has no readable product list"
+  "kidsCollections": []
  },
  "vakko": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "ebebek": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "beymen": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mavi": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "men": 129,
-   "women": 101,
+   "men": 136,
+   "women": 116,
    "other": 1,
    "kids": 1
   },
@@ -3294,7 +3292,7 @@
  },
  "machka": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lc-waikiki": {
@@ -3307,16 +3305,18 @@
    "other": 85
   },
   "via": "sitemap",
-  "kidsCollections": []
+  "kidsCollections": [],
+  "stale": true,
+  "lastError": "site blocks automatic reading or has no readable product list"
  },
  "twist": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "collezione": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "other": 600,
    "women": 3
@@ -3326,37 +3326,38 @@
  },
  "network": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "armine": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "women": 20
+   "women": 19
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "kayra": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "defacto": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 285,
-   "women": 229,
-   "men": 86
+   "kids": 151,
+   "men": 207,
+   "women": 216,
+   "other": 26
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "ipekyol": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "women": 600
   },
@@ -3365,20 +3366,20 @@
  },
  "bigdart": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "men": 24,
-   "women": 576
+   "men": 19,
+   "women": 579
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "setre": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 154,
-   "women": 445,
+   "kids": 87,
+   "women": 512,
    "men": 1
   },
   "via": "sitemap",
@@ -3386,160 +3387,159 @@
  },
  "sefamerve": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 42,
+   "kids": 43,
    "men": 1,
-   "women": 557
+   "women": 556
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "penti": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 50,
-   "other": 35,
-   "women": 52,
-   "men": 127
+   "women": 55,
+   "other": 39,
+   "men": 120
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "aker": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 8,
-   "women": 592
+   "kids": 9,
+   "women": 591
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "kigl": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "men": 1000,
-   "kids": 33,
-   "women": 34
+   "kids": 31,
+   "women": 31
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "lela": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 136,
-   "men": 155,
-   "women": 309
+   "kids": 138,
+   "men": 154,
+   "women": 308
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "colin-s": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 6,
    "men": 291,
-   "women": 301
+   "women": 302
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "mudo": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 35,
+   "kids": 37,
+   "home": 191,
    "men": 185,
-   "women": 187,
-   "other": 173,
-   "home": 20
+   "women": 186,
+   "other": 1
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "panco": {
   "status": "error",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "Invalid URL"
  },
  "nebbati": {
   "status": "unreachable",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site did not respond"
  },
  "joker": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 830
+   "kids": 807
   },
   "via": "shopify",
   "kidsCollections": [
    "B Baby",
    "Baby On The Go",
-   "Bebek Anne Ürünleri ve İhtiyaçları",
-   "Bebek Arabaları ve Puset Modelleri",
+   "Bebek Anne",
+   "Bebek Arabaları / Pusetler",
    "Bebek Arabası Aksesuarları",
    "Bebek Arabası ve Karyola Oyuncakları",
    "Bebek Bakım ve Sağlık",
    "Bebek Bisikleti",
    "Bebek Giyim",
    "Bebek Göz Hijyen Mendilleri",
-   "Bebek Kangurusu ve Taşıyıcı Modelleri",
-   "Bebek Oto Koltuğu Modelleri",
    "Bebek Oyuncakları",
    "Body & Paketli Body",
-   "Kabin Boy Bebek Arabası Modelleri",
-   "Portbebeli Bebek Arabası Modelleri",
-   "Travel Sistem Bebek Arabası Modelleri",
+   "Kabin Boy Bebek Arabaları",
+   "Kangurular",
+   "Portbebeli Bebek Arabaları (Baby Wellness)",
+   "Travel Sistem Bebek Arabaları",
    "Tulum ve Pijama",
    "Yenidoğan Bebek Hastane Çıkışı",
    "Yenidoğan Bebek Çocuk Giyim",
-   "İkiz Bebek Arabası Modelleri"
+   "İkiz Bebek Arabaları"
   ]
  },
  "sarar": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 5,
-   "men": 277,
+   "men": 280,
    "women": 201,
-   "other": 115
+   "other": 113
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "madame-coco": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "damat-tween": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 276,
-   "women": 5,
-   "men": 265
+   "kids": 293,
+   "women": 8,
+   "men": 285
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "loft": {
   "status": "website",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "avva": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 20,
    "men": 580
@@ -3549,11 +3549,11 @@
  },
  "english-home": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
-   "kids": 4,
+   "kids": 5,
    "men": 2,
-   "women": 4,
+   "women": 2,
    "home": 400
   },
   "via": "sitemap",
@@ -3561,11 +3561,11 @@
  },
  "altnyldz-classics": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-02",
   "counts": {
    "kids": 11,
-   "men": 219,
-   "women": 135
+   "men": 209,
+   "women": 141
   },
   "via": "sitemap",
   "kidsCollections": []
