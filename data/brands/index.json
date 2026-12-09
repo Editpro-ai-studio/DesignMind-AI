@@ -8975,28 +8975,26 @@
  },
  "shushu-tong": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "shein": {
   "status": "catalogue",
-  "checked": "2026-11-11",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 150,
-   "home": 400,
-   "women": 1,
-   "other": 1
+   "women": 275,
+   "kids": 140,
+   "men": 131,
+   "home": 1
   },
   "via": "sitemap",
-  "kidsCollections": [],
-  "stale": true,
-  "lastError": "site blocks automatic reading or has no readable product list"
+  "kidsCollections": []
  },
  "peacebird": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 1226,
+   "women": 1234,
    "men": 1000,
    "kids": 1,
    "other": 1
@@ -9006,7 +9004,7 @@
  },
  "commense": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "women": 1500
   },
@@ -9015,19 +9013,19 @@
  },
  "li-ning": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "semir": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "urban-revivo": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "men": 248,
+   "men": 276,
    "women": 1500,
    "other": 7,
    "kids": 1
@@ -9037,13 +9035,14 @@
  },
  "icicle": {
   "status": "error",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "Invalid URL"
  },
  "jnby": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
+   "other": 1,
    "women": 1500
   },
   "via": "shopify",
@@ -9113,12 +9112,12 @@
  },
  "angel-chen": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mo-and-co": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "women": 1500
   },
@@ -9127,10 +9126,10 @@
  },
  "feng-chen-wang": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
+   "men": 267,
    "women": 114,
-   "men": 265,
    "other": 13
   },
   "via": "shopify",
@@ -9138,32 +9137,33 @@
  },
  "ms-min": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "shiatzy-chen": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "uma-wang": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bosideng": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "men": 167,
+   "men": 166,
    "kids": 21,
-   "women": 168,
+   "women": 162,
    "other": 11
   },
   "via": "shopify",
   "kidsCollections": [
    "Boys' Down Jackets",
    "Clearance - Shop Kids'",
+   "Colour Your Christmas – Kids",
    "Kid's Puffer Jackets",
    "Kids",
    "Kids (Age 2-7 years)",
@@ -9181,30 +9181,28 @@
  },
  "cider": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 2,
-   "men": 1,
-   "women": 228
+   "women": 513
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "balabala": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 210
+   "kids": 226
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "halara": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 8,
-   "women": 166
+   "women": 190
   },
   "via": "sitemap",
   "kidsCollections": []
