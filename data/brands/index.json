@@ -6927,50 +6927,50 @@
  },
  "jacadi": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "okaidi": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "kiabi": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "chanel": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "louis-vuitton": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hermes": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "saint-laurent": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "sezane": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bonpoint": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 977,
-   "kids": 138
+   "women": 976,
+   "kids": 169
   },
   "via": "shopify",
   "kidsCollections": [
@@ -6978,7 +6978,6 @@
    "Bonpoint x The Woolmark Company bébé",
    "Bonpoint x The Woolmark Company fille",
    "Bonpoint x The Woolmark Company garçon",
-   "Journées Bonpoint - Enfant",
    "Croisière - Enfant",
    "Enfant",
    "Enfant - Bien-être animal",
@@ -6996,28 +6995,28 @@
    "Pulls, Cardigans - Enfant",
    "Tenues de Fêtes - Enfant ",
    "Vestes, Manteaux - Enfant",
-   "Journées VIP - Enfant"
+   "Soldes - Enfant"
   ]
  },
  "balmain": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 578,
-   "men": 378,
-   "other": 25
+   "men": 405,
+   "women": 693,
+   "other": 27
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "cyrillus": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 979,
-   "men": 618,
-   "women": 444,
-   "other": 275
+   "men": 620,
+   "kids": 980,
+   "women": 446,
+   "other": 274
   },
   "via": "shopify",
   "kidsCollections": [
@@ -7048,15 +7047,15 @@
  },
  "jacquemus": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "isabel-marant": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 1213,
-   "men": 251,
+   "women": 1500,
+   "men": 284,
    "other": 370
   },
   "via": "shopify",
@@ -7064,32 +7063,32 @@
  },
  "kenzo": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "claudie-pierlot": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 71
+   "women": 80
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "maje": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 97
+   "women": 111
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "rouje": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 642,
+   "women": 643,
    "kids": 2
   },
   "via": "shopify",
@@ -7097,17 +7096,17 @@
  },
  "ba-and-sh": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "zadig-and-voltaire": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "a-p-c": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "other": 600,
    "men": 62,
@@ -7118,9 +7117,9 @@
  },
  "ami-paris": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "men": 597,
+   "men": 598,
    "women": 144,
    "kids": 44
   },
@@ -7131,19 +7130,19 @@
  },
  "dior": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "other": 544,
-   "kids": 1
+   "other": 571,
+   "kids": 6
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "chloe": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 222,
+   "kids": 247,
    "other": 90
   },
   "via": "sitemap",
@@ -7151,34 +7150,34 @@
  },
  "petit-bateau": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "men": 15,
    "kids": 174,
-   "women": 192,
-   "other": 60
+   "men": 15,
+   "other": 60,
+   "women": 192
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "sandro": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 98,
-   "men": 151
+   "women": 103,
+   "men": 157
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "catimini": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "tartine-et-chocolat": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 1200,
    "women": 4,
@@ -7193,7 +7192,7 @@
    "Cardigans - Pulls - Sweats|Enfant fille",
    "Chaussures|enfant fille",
    "Chaussures|enfant garçon",
-   "Chemises|enfant garçon",
+   "Chemises | Garçon",
    "Cérémonie enfant",
    "Cérémonie junior fille",
    "Cérémonie junior garçon",
@@ -7239,7 +7238,7 @@
  },
  "sergent-major": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 1200,
    "men": 3,
@@ -7248,10 +7247,10 @@
   "via": "shopify",
   "kidsCollections": [
    "Anteprima - Bambino",
-   "Baby Sale",
-   "Baby-Jungen Sale",
-   "Baby-Mädchen Sale",
-   "Newborn Sale",
+   "Baby - Sale",
+   "Baby-Junge - Sale",
+   "Baby-Mädchen - Sale",
+   "Neugeborene - Sale",
    "Pre Rebajas - Bebé Niño",
    "Pre Rebajas - Niño",
    "Rebajas - Bebé Niño",
@@ -7263,12 +7262,12 @@
  },
  "vertbaudet": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "du-pareil-au-meme": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 1200
   },
@@ -7277,6 +7276,7 @@
    "Anteprima - Bambino",
    "Anteprima - Pigiama da bambino",
    "Anteprima -bambino & bambina",
+   "Ausverkauf | BABY MÄDCHEN",
    "Ausverkauf| BABY JUNGE",
    "Avant-premières | Pyjamas Enfant",
    "Chaussettes enfant",
@@ -7291,10 +7291,10 @@
  },
  "bonton": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
+   "kids": 353,
    "other": 339,
-   "kids": 352,
    "home": 1,
    "women": 3
   },
@@ -7347,11 +7347,11 @@
  },
  "louise-misha": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
+   "women": 376,
    "kids": 406,
-   "women": 384,
-   "other": 197
+   "other": 164
   },
   "via": "shopify",
   "kidsCollections": [
@@ -7462,46 +7462,46 @@
  },
  "emile-et-ida": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 156,
-   "women": 192
+   "kids": 154,
+   "women": 188
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "agnes-b": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "promod": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 23,
-   "women": 577
+   "kids": 22,
+   "women": 578
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "sessun": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 517
+   "women": 567
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "souleiado": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 4,
-   "men": 33,
-   "women": 66,
-   "other": 201,
+   "men": 44,
+   "women": 65,
+   "other": 191,
    "home": 296
   },
   "via": "sitemap",
