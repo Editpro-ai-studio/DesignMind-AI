@@ -3250,75 +3250,72 @@
  },
  "modanisa": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "koton": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 181,
-   "men": 86,
-   "women": 290,
-   "other": 43
+   "kids": 177,
+   "men": 90,
+   "women": 286,
+   "other": 47
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "vakko": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "ebebek": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "beymen": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mavi": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "men": 136,
-   "women": 116,
-   "other": 1,
-   "kids": 1
+   "men": 110,
+   "women": 87,
+   "other": 1
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "machka": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lc-waikiki": {
   "status": "catalogue",
-  "checked": "2026-11-25",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 181,
-   "men": 150,
-   "women": 184,
-   "other": 85
+   "kids": 126,
+   "women": 168,
+   "other": 54,
+   "men": 124
   },
   "via": "sitemap",
-  "kidsCollections": [],
-  "stale": true,
-  "lastError": "site blocks automatic reading or has no readable product list"
+  "kidsCollections": []
  },
  "twist": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "collezione": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "other": 600,
    "women": 3
@@ -3328,12 +3325,12 @@
  },
  "network": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "armine": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "women": 19
   },
@@ -3342,24 +3339,24 @@
  },
  "kayra": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "defacto": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 151,
-   "men": 207,
-   "women": 216,
-   "other": 26
+   "men": 200,
+   "women": 228,
+   "other": 21
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "ipekyol": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "women": 600
   },
@@ -3368,20 +3365,20 @@
  },
  "bigdart": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "men": 19,
-   "women": 579
+   "men": 16,
+   "women": 581
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "setre": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 87,
-   "women": 512,
+   "kids": 92,
+   "women": 507,
    "men": 1
   },
   "via": "sitemap",
@@ -3389,55 +3386,56 @@
  },
  "sefamerve": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 43,
+   "kids": 45,
    "men": 1,
-   "women": 556
+   "women": 554
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "penti": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 50,
-   "women": 55,
-   "other": 39,
-   "men": 120
+   "kids": 47,
+   "women": 52,
+   "other": 34,
+   "men": 121
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "aker": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 9,
-   "women": 591
+   "kids": 10,
+   "women": 587,
+   "men": 3
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "kigl": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "men": 1000,
-   "kids": 31,
-   "women": 31
+   "kids": 26,
+   "women": 32
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "lela": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 138,
-   "men": 154,
-   "women": 308
+   "kids": 142,
+   "men": 153,
+   "women": 305
   },
   "via": "sitemap",
   "kidsCollections": []
@@ -3451,36 +3449,38 @@
    "women": 302
   },
   "via": "sitemap",
-  "kidsCollections": []
+  "kidsCollections": [],
+  "stale": true,
+  "lastError": "site blocks automatic reading or has no readable product list"
  },
  "mudo": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 37,
-   "home": 191,
-   "men": 185,
+   "kids": 29,
+   "men": 188,
    "women": 186,
-   "other": 1
+   "other": 41,
+   "home": 155
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "panco": {
   "status": "error",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "Invalid URL"
  },
  "nebbati": {
   "status": "unreachable",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site did not respond"
  },
  "joker": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 807
+   "kids": 792
   },
   "via": "shopify",
   "kidsCollections": [
@@ -3508,40 +3508,45 @@
  },
  "sarar": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 5,
-   "men": 280,
-   "women": 201,
-   "other": 113
+   "men": 317,
+   "women": 175,
+   "other": 102
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "madame-coco": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "damat-tween": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 293,
-   "women": 8,
+   "kids": 295,
+   "women": 7,
    "men": 285
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "loft": {
-  "status": "website",
-  "checked": "2026-12-02",
-  "reason": "site blocks automatic reading or has no readable product list"
+  "status": "catalogue",
+  "checked": "2026-12-09",
+  "counts": {
+   "men": 300,
+   "women": 297
+  },
+  "via": "sitemap",
+  "kidsCollections": []
  },
  "avva": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 20,
    "men": 580
@@ -3551,11 +3556,11 @@
  },
  "english-home": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 5,
-   "men": 2,
-   "women": 2,
+   "men": 1,
+   "women": 1,
    "home": 400
   },
   "via": "sitemap",
@@ -3563,11 +3568,11 @@
  },
  "altnyldz-classics": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 11,
-   "men": 209,
-   "women": 141
+   "kids": 12,
+   "men": 213,
+   "women": 147
   },
   "via": "sitemap",
   "kidsCollections": []
