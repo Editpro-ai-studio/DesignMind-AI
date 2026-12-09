@@ -7509,12 +7509,13 @@
  },
  "familiar": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 1200
   },
   "via": "shopify",
   "kidsCollections": [
+   "BABY",
    "Baby - 02119FW35",
    "Baby - 02119FW36",
    "Baby - 02119FW37",
@@ -7572,6 +7573,7 @@
    "CATEGORY - KIDS",
    "Fall baby wear",
    "fall winter baby wear",
+   "KIDS",
    "Kids - 0118fw47",
    "Kids - 0118fw48",
    "Kids - 0118fw49",
@@ -7686,15 +7688,15 @@
    "New born - 0221FW85",
    "New born - 0221FW86",
    "New born - 0221FW87",
+   "NEWBORN",
    "Tシャツ-BABY",
-   "Tシャツ-KIDS",
    "お食事グッズ",
    "はじめてのおでかけ"
   ]
  },
  "miki-house": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 1200
   },
@@ -7739,27 +7741,27 @@
  },
  "comme-des-garcons": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "yohji-yamamoto": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "gu": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mina-perhonen": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "issey-miyake": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "other": 600,
    "men": 23
@@ -7769,22 +7771,22 @@
  },
  "kapital": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "visvim": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "united-arrows": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "journal-standard": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "sacai": {
@@ -7802,34 +7804,36 @@
  },
  "sousou": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "other": 600,
-   "kids": 26,
+   "kids": 43,
    "men": 2
   },
   "via": "shopify",
   "kidsCollections": [
+   "depoニャン ニットキャップ KIDS",
    "PROMOTION リュックサック キッズ",
    "【夏のセール2026】子供",
    "こども",
+   "ニットキャップ KIDS",
    "ベビーフィート",
    "リバーシブル ネックウォーマーKIDS"
   ]
  },
  "uniqlo": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "muji": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "other": 600,
+   "men": 816,
    "home": 400,
-   "men": 814,
-   "women": 805,
+   "women": 804,
    "kids": 6
   },
   "via": "shopify",
@@ -7837,12 +7841,12 @@
  },
  "beams": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "men": 1000,
-   "kids": 196,
-   "women": 530,
-   "other": 147
+   "other": 17,
+   "kids": 95,
+   "women": 18
   },
   "via": "shopify",
   "kidsCollections": [
@@ -7851,29 +7855,30 @@
    "BEAMS BOY SPRING '26",
    "Kids",
    "orSlow X BEAMS BOY",
+   "orSlow x BEAMS BOY [50th anniversary]",
    "Tailor TOYO x BEAMS BOY"
   ]
  },
  "tsumori-chisato": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "petit-main": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hakka-kids": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "neighborhood": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "men": 383
+   "men": 386
   },
   "via": "shopify",
   "kidsCollections": [
@@ -7883,29 +7888,29 @@
  },
  "branshes": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "snidel": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 168
+   "women": 180
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "nishimatsuya": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "earth-music-and-ecology": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 594,
-   "kids": 6
+   "women": 580,
+   "kids": 5
   },
   "via": "sitemap",
   "kidsCollections": []
