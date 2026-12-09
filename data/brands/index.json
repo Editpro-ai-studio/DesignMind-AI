@@ -9209,72 +9209,72 @@
  },
  "mango": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "zara": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "neck-and-neck": {
   "status": "unreachable",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site did not respond"
  },
  "massimo-dutti": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bershka": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "pull-and-bear": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "stradivarius": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "oysho": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lefties": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "zara-home": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bimba-y-lola": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mayoral": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "sfera": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "tuc-tuc": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 1200
   },
@@ -9391,16 +9391,16 @@
  },
  "springfield": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "paloma-wool": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "other": 600,
-   "men": 165,
-   "women": 53
+   "women": 53,
+   "men": 160
   },
   "via": "shopify",
   "kidsCollections": [
@@ -9409,16 +9409,17 @@
  },
  "ecoalf": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "other": 16,
-   "women": 208,
-   "men": 822
+   "men": 840,
+   "women": 220,
+   "other": 15
   },
   "via": "shopify",
   "kidsCollections": [
    "ABRIGOS DE NIÑOS",
    "ACCESORIOS KIDS",
+   "CAMISAS DE NIÑOS",
    "CAMISETAS DE NIÑOS",
    "CHALECOS DE NIÑOS",
    "Colección Because",
@@ -9461,16 +9462,16 @@
  },
  "laagam": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 282
+   "women": 336
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "bobo-choses": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "women": 176,
    "kids": 1025,
@@ -9525,8 +9526,6 @@
    "Kid’s Best Sellers",
    "Knitwear for Baby",
    "Knitwear for kid",
-   "LIMITED TIME SALE Baby",
-   "LIMITED TIME SALE Kid",
    "Loungewear for Kids",
    "New Arrivals Kid",
    "NEW ICONIC KID",
@@ -9546,6 +9545,8 @@
    "Skirts for kid",
    "Socks & Tights for baby",
    "Socks & tights for kids",
+   "Special Prices Baby",
+   "Special Prices Kid",
    "Spring Selection Baby",
    "Spring Selection Kids",
    "SS26 Pickles Collection for kids",
@@ -9565,9 +9566,9 @@
  },
  "the-animals-observatory": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 226,
+   "kids": 263,
    "women": 11
   },
   "via": "shopify",
@@ -9595,36 +9596,32 @@
    "KIDS SKIRTS & SHORTS",
    "KIDS SWEATPANTS",
    "KIDS SWEATSHIRTS AND HOODIES",
-   "Summer Baby",
-   "Summer Kid",
-   "TOPS & T-SHIRTS FOR KIDS",
-   "Winter Baby",
-   "Winter Kid"
+   "TOPS & T-SHIRTS FOR KIDS"
   ]
  },
  "gocco": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "nanos": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "loewe": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "pili-carrera": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "paz-rodriguez": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 1200
   },
@@ -9671,9 +9668,9 @@
  },
  "la-coqueta": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 759,
+   "kids": 775,
    "women": 13
   },
   "via": "shopify",
@@ -9737,6 +9734,7 @@
    "Children's Hats & Scarves",
    "Children's Knitwear",
    "Children's Leather Boots",
+   "Children's Sandals & Espadrilles",
    "Children's School Shoes",
    "Children's Shorts, Jeans & Trousers",
    "Girl Clothing (Aged 4-6 Years)",
@@ -9778,6 +9776,7 @@
    "Kids Knee High Socks",
    "Knitted Baby Clothes",
    "La Coqueta New In Boys Clothing",
+   "Newborn Essentials - 3 for 20% Off",
    "Newborn Occasionwear",
    "Newborns Body Vests",
    "Newborns Bonnets, Booties & Blankets",
@@ -9795,28 +9794,27 @@
  },
  "bonnet-a-pompon": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 300
+   "kids": 325
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "desigual": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "other": 455,
-   "women": 124,
-   "men": 14,
-   "kids": 6
+   "other": 244,
+   "women": 339,
+   "men": 14
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "cortefiel": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 150,
    "men": 150,
@@ -9828,7 +9826,7 @@
  },
  "adolfo-dominguez": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "men": 14,
    "women": 30,
@@ -9839,9 +9837,9 @@
  },
  "boboli": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 600
+   "kids": 592
   },
   "via": "sitemap",
   "kidsCollections": []
