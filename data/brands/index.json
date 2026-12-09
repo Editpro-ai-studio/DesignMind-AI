@@ -8584,37 +8584,44 @@
  },
  "mothercare-ae": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "max-fashion": {
-  "status": "website",
-  "checked": "2026-12-02",
-  "reason": "site blocks automatic reading or has no readable product list"
+  "status": "catalogue",
+  "checked": "2026-12-09",
+  "counts": {
+   "men": 14,
+   "other": 62,
+   "kids": 22,
+   "women": 1
+  },
+  "via": "sitemap",
+  "kidsCollections": []
  },
  "splash": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "babyshop": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "ounass": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lifestyle": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "men": 830,
+   "kids": 1088,
+   "men": 841,
    "women": 1500,
-   "kids": 1099,
-   "other": 98
+   "other": 91
   },
   "via": "shopify",
   "kidsCollections": [
@@ -8653,24 +8660,24 @@
  },
  "r-and-b": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "brands-for-less": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "centrepoint-uae": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bouguessa": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 398,
+   "women": 413,
    "kids": 9
   },
   "via": "shopify",
@@ -8678,7 +8685,7 @@
  },
  "dar-sara": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
    "kids": 18,
    "women": 162
@@ -8688,36 +8695,36 @@
  },
  "home-centre": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "taller-marmo": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 447,
-   "kids": 3
+   "kids": 5,
+   "women": 470
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "bambah": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "kids": 80,
-   "women": 1006
+   "women": 1034,
+   "kids": 80
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "the-giving-movement": {
   "status": "catalogue",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "counts": {
-   "women": 350,
-   "kids": 310,
-   "men": 286
+   "men": 290,
+   "women": 356,
+   "kids": 309
   },
   "via": "shopify",
   "kidsCollections": [
@@ -8734,7 +8741,7 @@
    "BOYS T-SHIRTS",
    "BOYS TOPS LONG SLEEVE",
    "CRINKLE KIDS",
-   "GIFT THE PERFECT PRICES",
+   "GIFT THE PERFECT PIECES",
    "GIRLS ALL BOTTOMS",
    "GIRLS ALL TOPS",
    "GIRLS DRESSES",
@@ -8747,11 +8754,13 @@
    "GIRLS SWEATPANTS & PANTS",
    "GIRLS T-SHIRTS",
    "GIRLS TOPS LONG SLEEVE",
+   "Kids - Navy",
    "Kids - Pitch Black",
    "KIDS 2 HOUR DELIVERY",
    "KIDS ALL BOTTOMS",
    "KIDS ALL GIFT",
    "KIDS ALL TOPS",
+   "Kids Always +971",
    "KIDS BESTSELLERS",
    "KIDS BESTSELLERS - BOTTOMS",
    "KIDS BESTSELLERS - HOODIES & JACKETS",
@@ -8761,13 +8770,18 @@
    "KIDS COLLECTION - BOYS",
    "KIDS COLLECTION - GIRLS",
    "KIDS COLLECTION FOR INFLUENCERS",
+   "KIDS COLOURS OF THE SEASON",
+   "KIDS CORE COLLECTION",
    "KIDS COSY SEASON",
    "KIDS COTTON JERSEY",
    "KIDS COTTON LUXE",
    "KIDS CRINKLED COTTON",
+   "KIDS DAILY FITS",
    "KIDS DENIM SHOP",
+   "KIDS DISCONNECT TO CONNECT",
    "Kids Discountable Item",
    "KIDS DRESSES",
+   "KIDS EMBOSSED TRACKSUITS",
    "KIDS FIRST TIME ON SALE",
    "KIDS FOOTWEAR & ACCESSORIES",
    "KIDS FOUNDATION COLLECTION",
@@ -8791,6 +8805,7 @@
    "KIDS PASTEL GELATO",
    "KIDS PREMIUM GIFTING",
    "KIDS PRIDE OF SAUDI",
+   "KIDS RAMADAN EDIT",
    "KIDS REGULAR FITS",
    "KIDS RIBBED LOUNGE",
    "KIDS RIDING CLUB",
@@ -8821,7 +8836,11 @@
    "KIDS SHOP BY - OFF WHITE",
    "KIDS SHOP BY COLOUR - BLACK AND BROWN",
    "KIDS SHOP BY COLOUR - IVORY",
+   "KIDS SHOP BY COLOUR - NAVY",
+   "KIDS SHOP BY COLOUR - PINK",
    "KIDS SHOP BY COLOUR - PITCH BLACK",
+   "KIDS SHOP BY COLOUR - TRUFFLE",
+   "Kids Shop by Sets",
    "KIDS SHORTS",
    "KIDS SITEWIDE EXTRA20",
    "KIDS SLEEPWEAR",
@@ -8833,8 +8852,8 @@
    "KIDS T-SHIRTS",
    "KIDS TGM CLASSICS",
    "KIDS TOP SALE PICKS",
-   "KIDS TRAVEL ESSENTIALS",
    "KIDS TRAVEL WITH TGM",
+   "KIDS TRENDING SETS",
    "KIDS UNDER 200 AED",
    "KIDS VACATION EDIT",
    "KIDS VALENTINE'S DAY EDIT",
@@ -8855,7 +8874,7 @@
  },
  "namshi": {
   "status": "website",
-  "checked": "2026-12-02",
+  "checked": "2026-12-09",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "honayda": {
