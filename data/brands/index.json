@@ -8624,7 +8624,7 @@
  },
  "mothercare-ae": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "max-fashion": {
@@ -8637,31 +8637,39 @@
    "women": 1
   },
   "via": "sitemap",
-  "kidsCollections": []
+  "kidsCollections": [],
+  "stale": true,
+  "lastError": "site blocks automatic reading or has no readable product list"
  },
  "splash": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "babyshop": {
-  "status": "website",
-  "checked": "2026-12-09",
-  "reason": "site blocks automatic reading or has no readable product list"
+  "status": "catalogue",
+  "checked": "2026-12-16",
+  "counts": {
+   "kids": 254,
+   "men": 124,
+   "women": 130
+  },
+  "via": "sitemap",
+  "kidsCollections": []
  },
  "ounass": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lifestyle": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 1088,
-   "men": 841,
+   "kids": 1110,
+   "men": 655,
    "women": 1500,
-   "other": 91
+   "other": 95
   },
   "via": "shopify",
   "kidsCollections": [
@@ -8700,22 +8708,29 @@
  },
  "r-and-b": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "brands-for-less": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "centrepoint-uae": {
-  "status": "website",
-  "checked": "2026-12-09",
-  "reason": "site blocks automatic reading or has no readable product list"
+  "status": "catalogue",
+  "checked": "2026-12-16",
+  "counts": {
+   "kids": 68,
+   "women": 116,
+   "men": 85,
+   "other": 1
+  },
+  "via": "sitemap",
+  "kidsCollections": []
  },
  "bouguessa": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 413,
    "kids": 9
@@ -8725,46 +8740,46 @@
  },
  "dar-sara": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 18,
-   "women": 162
+   "women": 174
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "home-centre": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "taller-marmo": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 5,
-   "women": 470
+   "women": 464,
+   "kids": 5
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "bambah": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 1034,
-   "kids": 80
+   "kids": 81,
+   "women": 1037
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "the-giving-movement": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "men": 290,
-   "women": 356,
-   "kids": 309
+   "kids": 313,
+   "men": 291,
+   "women": 367
   },
   "via": "shopify",
   "kidsCollections": [
@@ -8805,6 +8820,7 @@
    "KIDS BESTSELLERS - BOTTOMS",
    "KIDS BESTSELLERS - HOODIES & JACKETS",
    "KIDS BESTSELLERS - TOPS",
+   "KIDS BUNDLES",
    "KIDS CITY PRINTS",
    "KIDS COLLECTION",
    "KIDS COLLECTION - BOYS",
@@ -8872,7 +8888,6 @@
    "KIDS SCUBA SOFT",
    "KIDS SEASONAL COLOURS",
    "KIDS SECRET SALE",
-   "KIDS SETS",
    "KIDS SHOP BY - OFF WHITE",
    "KIDS SHOP BY COLOUR - BLACK AND BROWN",
    "KIDS SHOP BY COLOUR - IVORY",
@@ -8914,7 +8929,7 @@
  },
  "namshi": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "honayda": {
