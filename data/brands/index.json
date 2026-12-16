@@ -8934,12 +8934,12 @@
  },
  "honayda": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "redtag": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "other": 8
   },
@@ -8947,13 +8947,19 @@
   "kidsCollections": []
  },
  "centrepoint": {
-  "status": "website",
-  "checked": "2026-12-09",
-  "reason": "site blocks automatic reading or has no readable product list"
+  "status": "catalogue",
+  "checked": "2026-12-16",
+  "counts": {
+   "kids": 77,
+   "women": 140,
+   "men": 94
+  },
+  "via": "sitemap",
+  "kidsCollections": []
  },
  "arwa-al-banawi": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 23
   },
@@ -8962,68 +8968,76 @@
  },
  "lomar": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "men": 177
+   "men": 190
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "ashi-studio": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "leem": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hindamme": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "toby": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "men": 2
+   "men": 341,
+   "women": 3,
+   "kids": 21
   },
-  "via": "woocommerce",
+  "via": "shopify",
   "kidsCollections": []
  },
  "mothercare-ksa": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "max-fashion-ksa": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "babyshop-ksa": {
-  "status": "website",
-  "checked": "2026-12-09",
-  "reason": "site blocks automatic reading or has no readable product list"
+  "status": "catalogue",
+  "checked": "2026-12-16",
+  "counts": {
+   "kids": 298,
+   "men": 149,
+   "women": 153
+  },
+  "via": "sitemap",
+  "kidsCollections": []
  },
  "nice-things": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 14,
-   "women": 576
+   "kids": 12,
+   "women": 568
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "femi9": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 56,
-   "women": 437
+   "women": 441
   },
   "via": "sitemap",
   "kidsCollections": []
