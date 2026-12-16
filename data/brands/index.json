@@ -1,17 +1,17 @@
 {
  "khaadi": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "maria-b": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1500,
-   "kids": 753,
-   "men": 99,
-   "other": 93
+   "other": 94,
+   "kids": 754,
+   "men": 99
   },
   "via": "shopify",
   "kidsCollections": [
@@ -35,25 +35,23 @@
  },
  "alkaram": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 44,
+   "kids": 43,
+   "men": 253,
    "women": 1500,
-   "men": 276,
-   "home": 46,
-   "other": 6
+   "home": 5,
+   "other": 3
   },
   "via": "shopify",
   "kidsCollections": [
    "Boys",
    "BOYS",
-   "BOYS 25% OFF",
    "BOYS ESSENTIALS",
    "BOYS SALE",
    "BOYS WESTERN",
    "Girls",
    "GIRLS",
-   "GIRLS 25% OFF",
    "GIRLS ESSENTIALS",
    "GIRLS LUXE",
    "GIRLS SALE",
@@ -61,9 +59,7 @@
    "GIRLS WESTERN",
    "Kids",
    "KIDS",
-   "KIDS",
    "KIDS SALE",
-   "KIDS SALE 25% OFF",
    "KIDS SALE 50% OFF",
    "KIDS' ROOM",
    "New In Boys",
@@ -73,12 +69,12 @@
  },
  "limelight": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
+   "kids": 118,
+   "men": 116,
    "women": 1500,
-   "kids": 110,
-   "other": 2,
-   "men": 116
+   "other": 2
   },
   "via": "shopify",
   "kidsCollections": [
@@ -101,7 +97,7 @@
  },
  "nishat-linen": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1500,
    "other": 600,
@@ -112,11 +108,11 @@
  },
  "junaid-jamshed": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "other": 51,
-   "men": 1000,
    "kids": 1200,
+   "men": 1000,
+   "other": 9,
    "women": 1500
   },
   "via": "shopify",
@@ -159,17 +155,16 @@
    "Teen Girls",
    "Teens & Kids Collection",
    "test girls",
-   "Trousers",
    "WINTER COLLECTION"
   ]
  },
  "beechtree": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 199,
-   "women": 856,
-   "other": 497
+   "women": 947,
+   "other": 519,
+   "kids": 219
   },
   "via": "shopify",
   "kidsCollections": [
@@ -320,24 +315,27 @@
    "NEW KIDS FUSION",
    "NEW KIDS FUSION GIRL",
    "NEW KIDS FUSION GIRL 2P EMB",
+   "NEW KIDS FUSION GIRL KNIT SETS",
    "NEW KIDS FUSION GIRL SWEATSHIRT",
    "NEW KIDS FUSION GIRL TOPS",
    "NEW KIDS FUSION LG",
    "NEW KIDS FUSION LG 2P EMB",
    "NEW KIDS FUSION LG BOTTOM",
+   "NEW KIDS FUSION LG KNIT SET",
    "NEW KIDS OUTERWEAR",
-   "NEW KIDS OUTERWEAR GIRLS"
+   "NEW KIDS OUTERWEAR GIRLS",
+   "NEW KIDS OUTERWEAR HOODIE"
   ]
  },
  "gul-ahmed": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 759,
+   "kids": 395,
    "men": 1000,
    "women": 1500,
    "home": 400,
-   "other": 423
+   "other": 535
   },
   "via": "shopify",
   "kidsCollections": [
@@ -380,16 +378,16 @@
  },
  "bonanza-satrangi": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "men": 1000,
    "women": 1500,
-   "other": 96,
-   "kids": 178
+   "other": 131,
+   "kids": 173
   },
   "via": "shopify",
   "kidsCollections": [
-   "Blessed Friday Sale - Kids",
+   "Big Bag Sale - Kids",
    "Boys",
    "Girl 1-PC",
    "Girl 2-PC",
@@ -406,12 +404,12 @@
  },
  "bareeze": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "sana-safinaz": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1500,
    "kids": 466
@@ -426,12 +424,12 @@
  },
  "sapphire": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "cross-stitch": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1500,
    "kids": 1
@@ -441,7 +439,7 @@
  },
  "lulusar": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1500
   },
@@ -450,19 +448,19 @@
  },
  "hopscotch-pk": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 336
+   "kids": 97
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "generation": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "other": 600,
    "women": 1500,
+   "other": 600,
    "kids": 2
   },
   "via": "shopify",
@@ -470,7 +468,7 @@
  },
  "minnie-minors": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 1200,
    "men": 5
@@ -526,6 +524,7 @@
    "Ifants Girls Western BX",
    "Infant boy Bodysuits & Sleepwear",
    "Infant Boys",
+   "Infant Boys Bottoms-26",
    "Infant Boys Eastern BX",
    "Infant boys eastern wear-26",
    "Infant boys rompers & dungarees",
@@ -533,8 +532,9 @@
    "Infant Boys Sweaters & Jackets-26",
    "Infant Boys Trousers",
    "Infant Girls Bodysuits & Jumpsuit-26",
+   "Infant Girls Bottoms-26",
    "Infant Girls Frocks",
-   "Infant Girls Pajamas & Tights",
+   "Infant Girls Pajamas & Tights-old",
    "Infant Girls T-shirts-26",
    "Infant/Newborn-26",
    "Infants Boys Shahlwar",
@@ -601,7 +601,7 @@
    "MM Girls-26",
    "MM Hand Embroidered Girls 24",
    "MM Highnecks 24",
-   "MM Infant Boys Pajamas & Trousers",
+   "MM Infant Boys Pajamas & Trousers-old",
    "MM Infant Boys Shirts",
    "MM Infant Boys Vestpack'25",
    "MM Infant Girls Sweaters & Jackets-26",
@@ -659,10 +659,10 @@
    "SS Boys Waistcoats'25",
    "SS Boys Western T-shirts & Polos-26",
    "SS Boys-26",
+   "SS Eastern Boys Bottoms-26",
    "SS EASTERN GIRLS TROUSERS",
    "SS EASTERN WEAR BOYS BOTTOMS",
    "SS Eastern wear Boys Shalwar's",
-   "SS Eastern wear Boys Trousers",
    "SS EASTERN WEAR GIRLS SHALWAR",
    "SS Girl Sweaters-26",
    "SS Girls",
@@ -712,17 +712,17 @@
  },
  "breakout": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "zellbury": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 1500,
-   "other": 600,
    "men": 1000,
-   "kids": 309
+   "other": 600,
+   "women": 1500,
+   "kids": 320
   },
   "via": "shopify",
   "kidsCollections": [
@@ -743,7 +743,7 @@
  },
  "zeezou": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 473
   },
@@ -772,12 +772,12 @@
  },
  "leisure-club": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "beri-and-coral": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 69,
    "women": 50
@@ -787,9 +787,9 @@
  },
  "hummingbirds": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 245,
+   "kids": 246,
    "men": 53
   },
   "via": "shopify",
@@ -856,12 +856,12 @@
  },
  "edenrobe": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "men": 1000,
-   "women": 1500,
    "kids": 1200,
-   "other": 53
+   "women": 1500,
+   "other": 58,
+   "men": 1000
   },
   "via": "shopify",
   "kidsCollections": [
@@ -931,9 +931,9 @@
  },
  "cuddle-cradle": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 136
+   "kids": 138
   },
   "via": "shopify",
   "kidsCollections": [
@@ -974,30 +974,29 @@
  },
  "baroque": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 929
+   "women": 939
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "zara-shahjahan": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 1079
+   "women": 1028
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "outfitters": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 1200,
    "men": 1000,
-   "women": 916,
-   "other": 1
+   "women": 920
   },
   "via": "shopify",
   "kidsCollections": [
@@ -1278,12 +1277,12 @@
  },
  "mushq": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "elan": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1134
   },
@@ -1292,7 +1291,7 @@
  },
  "rollover": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 1200
   },
@@ -1422,10 +1421,10 @@
  },
  "bachaa-party": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 1200,
-   "men": 13
+   "men": 18
   },
   "via": "shopify",
   "kidsCollections": [
@@ -1595,6 +1594,7 @@
    "Baby Clothes | Summer 2025",
    "Baby Diapers",
    "Baby Fest",
+   "Baby Gear Under 999",
    "Baby Gift Sets",
    "Baby Girl - Gifting",
    "Baby Girl Dresses & Clothes",
@@ -1610,6 +1610,7 @@
    "Baby Girl Hoodies & Sweatshirts",
    "Baby Girl Hoodies & Sweatshirts | Sale",
    "Baby Girl Jackets",
+   "Baby Girl Jackets | Sale",
    "Baby Girl Nightwear",
    "Baby Girl Nightwear Fall/Winter",
    "Baby Girl Nightwear Summer 2026",
@@ -1874,6 +1875,7 @@
    "Girls Casual Tops",
    "Girls Clogs",
    "Girls Clothing | Teens",
+   "Girls Co-Ord Sets",
    "Girls Coats & Jackets",
    "Girls Coats & Jackets | Girls Apparel | Sale",
    "Girls Coats & Jackets | Teens",
@@ -1943,13 +1945,12 @@
    "Girls Shorts And Skirts | Summer 2026",
    "Girls Slippers",
    "Girls Slippers - Sale",
-   "Girls Slippers Fall  2026",
-   "Girls Sneakers"
+   "Girls Slippers Fall  2026"
   ]
  },
  "zubaidas": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 1200
   },
@@ -1968,14 +1969,17 @@
    "Baby Boy Suit Sets Winter Collection at Zubaidas Official™ Pakistan",
    "Baby Boy Trousers",
    "Baby Boys Body Suits Collection at Zubaidas",
+   "Baby Boys Ethnic Wear at Zubaidas Official™ Pakistan",
    "Baby Boys High Necks at Zubaidas",
    "Baby Boys Pants Collection at Zubaidas Official™ Pakistan",
    "Baby Boys Rompers Summer at Zubaidas",
    "Baby Boys Rompers Winter Collection at Zubaidas",
    "Baby Boys Shorts Collection at Zubaidas Official™ Pakistan",
    "Baby Boys Summer Fashion at Zubaidas Official™ Pakistan",
+   "Baby Boys Winter Body Suits at Zubaidas",
    "Baby Boys Winter Fashion at Zubaidas",
    "Baby Boys Winter Pajamas at Zubaidas",
+   "Baby Brezza Premium US Feeding and Care Products at Zubaidas",
    "Baby Carriers",
    "Baby Carry Cots at Zubaidas Official™ Pakistan",
    "Baby Dining Essentials: Bowls, Plates, and Utensils at Zubaidas",
@@ -1985,6 +1989,7 @@
    "Baby Feeding Chairs and Baby High Chairs Bambies® at Zubaidas Official™ Pakistan",
    "Baby Feeding Chairs and Baby High Chairs Chicco® at Zubaidas Official™ Pakistan",
    "Baby Feeding Chairs and Baby High Chairs Graco® at Zubaidas Official™ Pakistan",
+   "Baby Feeding Products Dryers at Zubaidas",
    "Baby Footwear Upto 50% Off",
    "Baby Gears 50% Off Collection",
    "Baby Gears Accessories at Zubaidas",
@@ -1992,6 +1997,7 @@
    "Baby Girl Booties",
    "Baby Girl Caps",
    "Baby Girl Clothing",
+   "Baby Girl Dress Shoes",
    "Baby Girl Dresses",
    "Baby Girl Footwear",
    "Baby Girl Hairbands",
@@ -2040,7 +2046,9 @@
    "Bambies Exclusive Baby Rockers at Zubaidas",
    "Bambies Exclusive Baby Swings at Zubaidas",
    "Bambies Newborn Essentials at Zubaidas",
+   "Bambies® Baby Suits Fox Theme Collection at Zubaidas Official™ Pakistan",
    "Bambies® Exclusive Baby Bouncers at Zubaidas Official™ Pakistan",
+   "Bambies® Exclusive Baby Carry Cots at Zubaidas Official™ Pakistan",
    "Bambies® Exclusive Baby Gears at Zubaidas Official™ Pakistan",
    "Bambies® Exclusive Baby Walkers at Zubaidas Official™ Pakistan",
    "Bambies® Newborn Essentials Pajamas at Zubaidas Official™ Pakistan",
@@ -2072,12 +2080,14 @@
    "Boys Winter Suit Sets at Zubaidas",
    "Bus Theme for Boys",
    "Canpol Babies Bath Products Collection at Zubaidas Official™",
-   "Canpol Babies Feeding & Nursing Products Collection at Zubaidas Official™",
+   "Canpol Babies Feeding & Nursing Products Collection at Zubaidas",
    "Canpol Babies Health and Safety Products Collection at Zubaidas Official™",
    "Canpol Baby Products at Zubaidas",
    "Chicco Baby Products at Zubaidas",
    "Chicco® Baby Strollers at Zubaidas Official™ Pakistan",
    "Chicco® Exquisite Baby Gears at Zubaidas Official™ Pakistan",
+   "Clouds Theme for Boys",
+   "Dino Theme for Boys",
    "Dream Baby Products at Zubaidas",
    "Farlin Baby Products at Zubaidas",
    "Floral Theme for Girls",
@@ -2127,9 +2137,11 @@
    "Kids Edges and corners Guard",
    "Kids Fashion Upto 50% Off",
    "Kids Footwear Upto 50% Off",
+   "Kids Hair Care",
    "Kids Health & Safety",
    "Kids High Necks at Zubaidas",
    "Kids Lotion",
+   "Kids Oil",
    "Kids Pants Collection at Zubaidas Official™ Pakistan",
    "Kids Rash Creams",
    "Kids Rompers and Jumpsuits Collection at Zubaidas",
@@ -2138,7 +2150,7 @@
    "Kids Tables and Chairs at Zubaidas Pakistan",
    "Kids Textiles",
    "Kids Wipes & Wipes Dispensers",
-   "Lovi Baby Products at Zubaidas",
+   "Lovi Baby Feeding and Nursing Products at Zubaidas",
    "Master Molty Baby Products at Zubaidas",
    "New Arrivals Baby Gears at Zubaidas",
    "Newborn Essentials 50% Off Collection",
@@ -2155,20 +2167,21 @@
    "Peach Floral Theme for Girls",
    "Peach Fruity Theme for Girls",
    "Pigeon Baby Products at Zubaidas",
-   "Pilot Theme for Boys"
+   "Pilot Theme for Boys",
+   "Pink Floral Theme for Girls"
   ]
  },
  "ethnic": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "charizma": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 1095,
-   "kids": 31
+   "women": 1153,
+   "kids": 33
   },
   "via": "shopify",
   "kidsCollections": [
@@ -2181,26 +2194,26 @@
  },
  "rang-ja": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mausummery": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 51
+   "women": 50
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "kayseria": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "warda": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 153,
    "kids": 1
@@ -2210,7 +2223,7 @@
  },
  "motifz": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1500,
    "kids": 10
@@ -2222,9 +2235,9 @@
  },
  "so-kamal": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "other": 176,
+   "other": 205,
    "women": 1500,
    "men": 73
   },
@@ -2233,21 +2246,21 @@
  },
  "ego": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 783,
-   "kids": 14
+   "women": 739,
+   "kids": 13
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "asim-jofa": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1500,
    "kids": 93,
-   "men": 75
+   "men": 74
   },
   "via": "shopify",
   "kidsCollections": [
@@ -2270,16 +2283,16 @@
  },
  "jazmin": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 729
+   "women": 732
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "sobia-nazir": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 435
   },
@@ -2288,16 +2301,16 @@
  },
  "chinyere": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 906
+   "women": 1088
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "afrozeh": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 556
   },
@@ -2306,29 +2319,29 @@
  },
  "saira-rizwan": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 462
+   "women": 475
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "qalamkar": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 268,
-   "men": 12
+   "men": 14,
+   "women": 272
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "faiza-saqlain": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "men": 316,
-   "women": 688,
+   "women": 697,
    "kids": 7
   },
   "via": "shopify",
@@ -2338,11 +2351,11 @@
  },
  "saya": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "men": 354,
-   "women": 1500,
-   "kids": 1200
+   "kids": 1200,
+   "men": 390,
+   "women": 1500
   },
   "via": "shopify",
   "kidsCollections": [
@@ -2382,7 +2395,7 @@
  },
  "republic-womenswear": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1465
   },
@@ -2391,12 +2404,12 @@
  },
  "almirah": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "men": 1000,
-   "kids": 396,
    "women": 1500,
-   "other": 80
+   "kids": 394,
+   "other": 29
   },
   "via": "shopify",
   "kidsCollections": [
@@ -2434,7 +2447,7 @@
  },
  "kross-kulture": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 104
   },
@@ -2443,9 +2456,9 @@
  },
  "nureh": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 603
+   "women": 612
   },
   "via": "shopify",
   "kidsCollections": [
@@ -2456,20 +2469,20 @@
  },
  "image": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lama": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "agha-noor": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 465,
-   "kids": 34,
+   "women": 471,
+   "kids": 31,
    "men": 1
   },
   "via": "shopify",
@@ -2480,39 +2493,39 @@
  },
  "imrozia": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 153
+   "women": 176
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "emaan-adeel": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 484
+   "women": 494
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "rang-rasiya": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 1230
+   "women": 1234
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "ittehad-textiles": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "zeen": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1500,
    "kids": 46
@@ -2527,16 +2540,16 @@
  },
  "al-zohaib": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 249
+   "women": 246
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "firdous": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 343
   },
@@ -2545,12 +2558,12 @@
  },
  "tawakkal-fabrics": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "orient-textiles": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 234
   },
@@ -2559,18 +2572,18 @@
  },
  "iznik": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 275
+   "women": 270
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "gulaal": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 458
+   "women": 464
   },
   "via": "shopify",
   "kidsCollections": [
@@ -2579,44 +2592,45 @@
  },
  "hsy": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 3,
-   "other": 239
+   "other": 238
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "bin-saeed": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 1116
+   "women": 1156,
+   "kids": 1
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "taana-baana": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 390
+   "women": 383
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "ramsha": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 648
+   "women": 652
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "ali-xeeshan": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "other": 513,
    "men": 97,
@@ -2627,15 +2641,15 @@
   "kidsCollections": []
  },
  "faraz-manan": {
-  "status": "website",
-  "checked": "2026-12-09",
-  "reason": "site blocks automatic reading or has no readable product list"
+  "status": "unreachable",
+  "checked": "2026-12-16",
+  "reason": "site did not respond"
  },
  "misha-lakhani": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 840,
+   "women": 831,
    "kids": 2
   },
   "via": "shopify",
@@ -2643,21 +2657,21 @@
  },
  "nomi-ansari": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "tena-durrani": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 167
+   "women": 168
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "saira-shakira": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 764,
    "kids": 2
@@ -2667,12 +2681,12 @@
  },
  "fahad-hussayn": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "nida-azwer": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1500,
    "men": 20
@@ -2684,19 +2698,19 @@
  },
  "lakhany-by-lsm": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 1500,
-   "men": 552
+   "men": 569,
+   "women": 1500
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "sania-maskatiya": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 1410,
+   "women": 1412,
    "men": 109
   },
   "via": "shopify",
@@ -2704,7 +2718,7 @@
  },
  "shiza-hassan": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 438
   },
@@ -2713,7 +2727,7 @@
  },
  "ansab-jahangir": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mohsin-naveed-ranjha": {
@@ -2730,26 +2744,26 @@
  },
  "farah-talib-aziz": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "annus-abrar": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "kamiar-rokni": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 7
+   "women": 11
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "hussain-rehar": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 1500,
    "men": 50
@@ -2759,37 +2773,37 @@
  },
  "bunto-kazmi": {
   "status": "unreachable",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site did not respond"
  },
  "erum-khan": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "suffuse-by-sana-yasir": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 575
+   "women": 573
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "ammara-khan": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 161
+   "women": 160
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "amir-adnan": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "men": 382,
+   "men": 393,
    "women": 15
   },
   "via": "shopify",
@@ -2797,14 +2811,14 @@
  },
  "deepak-perwani": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "maryum-n-maria": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 417
+   "women": 425
   },
   "via": "shopify",
   "kidsCollections": [
@@ -2815,9 +2829,9 @@
  },
  "zainab-chottani": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 1082,
+   "women": 1083,
    "men": 35
   },
   "via": "shopify",
@@ -2825,7 +2839,7 @@
  },
  "emraan-rajput": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "men": 810,
    "women": 64,
@@ -2839,7 +2853,7 @@
  },
  "uniworth": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "men": 1000,
    "women": 28
@@ -2849,19 +2863,19 @@
  },
  "mahgul": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 936
+   "women": 934
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "cambridge": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "men": 1000,
-   "kids": 153
+   "kids": 151
   },
   "via": "shopify",
   "kidsCollections": [
@@ -2882,7 +2896,7 @@
  },
  "charcoal": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "men": 1000,
    "kids": 1
@@ -2892,11 +2906,11 @@
  },
  "brumano": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "men": 1000,
-   "women": 49,
-   "kids": 901
+   "kids": 901,
+   "women": 48
   },
   "via": "shopify",
   "kidsCollections": [
@@ -2935,13 +2949,13 @@
   ]
  },
  "gentry": {
-  "status": "website",
-  "checked": "2026-12-09",
-  "reason": "site blocks automatic reading or has no readable product list"
+  "status": "unreachable",
+  "checked": "2026-12-16",
+  "reason": "site did not respond"
  },
  "stoneage": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "other": 47,
    "men": 36,
@@ -2953,7 +2967,7 @@
  },
  "chenone": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "home": 304,
    "men": 279,
@@ -2969,10 +2983,10 @@
  },
  "dynasty-fabrics": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 542,
-   "men": 65
+   "women": 538,
+   "men": 64
   },
   "via": "shopify",
   "kidsCollections": [
@@ -2984,10 +2998,10 @@
  },
  "monark": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
+   "women": 53,
    "men": 1000,
-   "women": 52,
    "kids": 16
   },
   "via": "shopify",
@@ -2997,11 +3011,11 @@
  },
  "diners": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "men": 1000,
-   "women": 1334,
-   "kids": 932
+   "women": 1341,
+   "kids": 929
   },
   "via": "shopify",
   "kidsCollections": [
@@ -3074,18 +3088,18 @@
  },
  "cougar": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 1,
-   "women": 3,
-   "other": 596
+   "women": 2,
+   "other": 597
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "engine": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 1200,
    "men": 1000,
@@ -3239,14 +3253,12 @@
  },
  "equator": {
   "status": "catalogue",
-  "checked": "2026-11-04",
+  "checked": "2026-12-16",
   "counts": {
    "men": 600
   },
   "via": "sitemap",
-  "kidsCollections": [],
-  "stale": true,
-  "lastError": "site blocks automatic reading or has no readable product list"
+  "kidsCollections": []
  },
  "modanisa": {
   "status": "website",
