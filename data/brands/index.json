@@ -9925,32 +9925,32 @@
  },
  "esprit": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "sanetta": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hugo-boss": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "jako-o": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "jil-sander": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "escada": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 160
   },
@@ -9959,104 +9959,105 @@
  },
  "closed": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "gerry-weber": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "tom-tailor": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "opus": {
   "status": "unreachable",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site did not respond"
  },
  "marc-o-polo": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 248,
-   "men": 125,
-   "women": 212,
-   "other": 15
+   "kids": 243,
+   "men": 124,
+   "women": 217,
+   "other": 16
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "marc-cain": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "riani": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "armedangels": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "men": 1000,
-   "other": 600,
    "women": 1500,
-   "kids": 6
+   "other": 600,
+   "kids": 7,
+   "men": 1000
   },
   "via": "shopify",
   "kidsCollections": [
    "Damen accessoires Kinder Kappen",
-   "Herren Accessoires Kinder Kappen",
    "[RECO] Kinder Kappen"
   ]
  },
  "street-one": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lala-berlin": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "cecil": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hessnatur": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 70,
+   "kids": 68,
    "men": 17,
    "women": 17,
-   "other": 496
+   "other": 498
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "living-crafts": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "engel-natur": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bellybutton": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 1200
+   "kids": 1200,
+   "men": 8,
+   "women": 1
   },
   "via": "shopify",
   "kidsCollections": [
@@ -10068,11 +10069,12 @@
    "Baby Jacken",
    "Baby Jacken & Mäntel",
    "Baby Kleider",
+   "Baby Kleider & Röcke",
    "Baby Leggings",
-   "Baby Mantel",
    "Baby Pullover",
    "Baby Schuhe",
    "Baby Shorts",
+   "Baby Sneakers",
    "Baby Socken",
    "Baby Sweatshirts",
    "Baby T-Shirts",
@@ -10080,11 +10082,11 @@
    "Einteiler Babys",
    "Halbschuhe Kinder",
    "Hausschuhe Kinder",
-   "kids",
    "Kinder Accessoires",
    "Kinder Accessoires Sale",
    "Kinder Cap",
    "Kinder Sneaker",
+   "Kinder Stiefel",
    "Kinder Taschen",
    "Kinderschmuck",
    "Kinderschuhe",
@@ -10094,8 +10096,6 @@
    "Neuheiten Baby Accessoires",
    "Neuheiten Baby Schuhe",
    "Neuheiten Kinder Accessoires",
-   "oberteile-baby",
-   "oberteile-kids",
    "Overall Baby",
    "Sale",
    "Sale Baby Schuhe",
@@ -10107,22 +10107,22 @@
  },
  "sense-organics": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "steiff-kids": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "blutsgeschwister": {
-  "status": "unreachable",
-  "checked": "2026-12-09",
-  "reason": "site did not respond"
+  "status": "website",
+  "checked": "2026-12-16",
+  "reason": "site blocks automatic reading or has no readable product list"
  },
  "comma": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 600
   },
@@ -10131,22 +10131,22 @@
  },
  "bogner": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 128,
-   "women": 314,
-   "men": 147
+   "kids": 136,
+   "women": 308,
+   "men": 146
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "s-oliver": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 357,
-   "kids": 105,
-   "men": 138
+   "women": 352,
+   "kids": 107,
+   "men": 140
   },
   "via": "sitemap",
   "kidsCollections": []
