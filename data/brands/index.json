@@ -6211,21 +6211,21 @@
  },
  "max-mara": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "missoni": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "emilio-pucci": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 878,
-   "men": 5,
-   "kids": 190
+   "women": 927,
+   "kids": 194,
+   "men": 5
   },
   "via": "shopify",
   "kidsCollections": [
@@ -6235,11 +6235,11 @@
  },
  "benetton": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "men": 715,
-   "other": 600,
    "kids": 1200,
+   "men": 710,
+   "other": 600,
    "women": 11
   },
   "via": "shopify",
@@ -6378,7 +6378,6 @@
    "Nuovi Arrivi Body e tutine per baby",
    "Nuovi Arrivi Cappotti e giubbotti da bambino",
    "Nuovi Arrivi Completini e salopette per baby",
-   "Nuovi Arrivi Piumini da bambino",
    "Nuovi Arrivi Vestiti per baby",
    "Pigiami e intimo abbinato Kids",
    "Piumini leggeri da bambino",
@@ -6402,13 +6401,17 @@
    "Completini e salopette per baby",
    "Completini e salopette per baby Saldi",
    "Giubbotti da bambino",
-   "Look di primavera baby 0-18 mesi",
-   "Look di primavera bambini",
-   "Look di primavera bambino 6-14 anni",
+   "Look per vacanze sulla neve 0-18 mesi",
+   "Look per vacanze sulla neve bambina 6-14 anni",
+   "Look per vacanze sulla neve bambini",
+   "Look per vacanze sulla neve bambino 6-14 anni",
+   "Look per vacanze sulla neve bimba 1-6 anni",
+   "Look per vacanze sulla neve bimbo 1-6 anni",
    "Nuovi Arrivi Felpe e tute da bambino",
    "Nuovi Arrivi Intimo e pigiami da bambino",
    "Nuovi Arrivi Pantaloni e jeans da bambino",
    "Nuovi Arrivi Pantaloni per baby",
+   "Nuovi Arrivi Piumini da bambino",
    "Nuovi Arrivi T-shirt e camicie da bambino",
    "One Piece bambino 6-14 anni",
    "One Piece bambino 6-14 anni",
@@ -6416,6 +6419,7 @@
    "Paul Frank for junior boys 6-14 years old",
    "Paul Frank for kid boy 1-6 years",
    "Peanuts Kids",
+   "Pigiami & Pantofole Bambini",
    "Pigiami da bambino",
    "Piumini da bambino",
    "Piumini da bambino Saldi",
@@ -6426,10 +6430,12 @@
    "Polo da bambino",
    "Polo da bambino",
    "Polo da bambino Saldi",
-   "Rosso Junior Boy",
-   "Rosso Junior Girl",
-   "Rosso Kid Boy",
-   "Rosso Kid Girl",
+   "Red Kids",
+   "Rosso Bambina (6-14 anni)",
+   "Rosso Bambino (6-14 anni)",
+   "Rosso Bimba (1-6 anni)",
+   "Rosso Bimbo (1-6 anni)",
+   "Rosso Neonato (0-18 mesi)",
    "Saldi baby 0-18 mesi",
    "Saldi bambina 6-14 anni",
    "Saldi bambino 6-14 anni",
@@ -6437,45 +6443,38 @@
    "Saldi bimbo 1-6 anni",
    "Scarpe da bambino",
    "Sciarpe da bambino",
-   "Secret santa KIDS",
-   "Stranger Colors of Benetton bambino 6-14 anni",
-   "T-shirt a manica corta da bambino",
-   "Vacanze sulla neve Bambina",
-   "Vacanze sulla neve Bambini",
-   "Vacanze sulla neve Bambino",
-   "Vacanze sulla neve Bimba",
-   "Vacanze sulla neve Bimbo",
-   "Vacanze sulla neve Neonati"
+   "Secret santa per bambini",
+   "T-shirt a manica corta da bambino"
   ]
  },
  "gucci": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "versace": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "dolce-and-gabbana": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "etro": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "marni": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "moschino": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "men": 209,
    "women": 466,
@@ -6510,9 +6509,9 @@
  },
  "monnalisa": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 25
+   "kids": 192
   },
   "via": "shopify",
   "kidsCollections": [
@@ -6639,6 +6638,7 @@
    "BAMBINO > 2-14 ANNI > Accessori > Zaini",
    "BAMBINO > 2-14 ANNI > Accessori > Zaini > Zaini",
    "BLACK FRIDAY > BLACK FRIDAY SELECTION > Bambina > Scarpe > Stivali",
+   "Boy",
    "BAMBINO > 2-14 ANNI > Abbigliamento > Pantaloni > Joggings",
    "BAMBINO > 2-14 ANNI > Abbigliamento > T-Shirt&Camicie",
    "BAMBINO > 2-14 ANNI > Abbigliamento > T-Shirt&Camicie > Camicie",
@@ -6799,22 +6799,43 @@
    "BAMBINO > SCARPE > Stivali > Anfibi",
    "BAMBINO > SCARPE > Stivali > Stivaletti",
    "BAMBINO > SCARPE > Stringate",
-   "BAMBINO > SCARPE > Stringate > Stringate"
+   "BAMBINO > SCARPE > Stringate > Stringate",
+   "Boy > ABBIGLIAMENTO",
+   "Boy > ABBIGLIAMENTO > Beachwear",
+   "Boy > ABBIGLIAMENTO > Beachwear > Shorts Mare",
+   "Boy > ABBIGLIAMENTO > Giacche&Cappotti",
+   "Boy > ABBIGLIAMENTO > Giacche&Cappotti > Extralight&Antivento",
+   "Boy > ABBIGLIAMENTO > Maglie&Cardigan",
+   "Boy > ABBIGLIAMENTO > Maglie&Cardigan > Cardigan",
+   "Boy > ABBIGLIAMENTO > Maglie&Cardigan > Felpe",
+   "Boy > ABBIGLIAMENTO > Pantaloni",
+   "Boy > ABBIGLIAMENTO > Pantaloni > Joggings",
+   "Boy > ABBIGLIAMENTO > Pantaloni > Pantaloni",
+   "Boy > ABBIGLIAMENTO > Pantaloni > Shorts",
+   "Boy > ABBIGLIAMENTO > T-Shirt&Camicie",
+   "Boy > ABBIGLIAMENTO > T-Shirt&Camicie > Camicie",
+   "Boy > ABBIGLIAMENTO > T-Shirt&Camicie > Polo",
+   "Boy > ABBIGLIAMENTO > T-Shirt&Camicie > T-Shirt Maniche Corte",
+   "Boy > SCARPE",
+   "Boy > SCARPE > Neonato",
+   "Boy > SCARPE > Neonato > Neonato",
+   "Boy > SCARPE > Sandali",
+   "Boy > SCARPE > Sandali > Sandali"
   ]
  },
  "zegna": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "brunello-cucinelli": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "twinset": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "other": 600,
    "women": 1,
@@ -6826,26 +6847,26 @@
  },
  "liu-jo": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "ovs": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 325,
-   "men": 120,
-   "women": 120,
-   "other": 35
+   "kids": 319,
+   "men": 107,
+   "other": 58,
+   "women": 115
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "pinko": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 1231,
+   "women": 1246,
    "kids": 13
   },
   "via": "shopify",
@@ -6853,28 +6874,28 @@
  },
  "giorgio-armani": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 73,
-   "men": 343,
-   "women": 184
+   "men": 353,
+   "women": 174
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "elisabetta-franchi": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "patrizia-pepe": {
   "status": "website",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "motivi": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "women": 600
   },
@@ -6883,46 +6904,46 @@
  },
  "piccola-ludo": {
   "status": "unreachable",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "reason": "site did not respond"
  },
  "alberta-ferretti": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 712
+   "women": 735
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "valentino": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 56,
-   "men": 83,
-   "women": 376,
-   "other": 63
+   "kids": 64,
+   "men": 93,
+   "women": 355,
+   "other": 59
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "il-gufo": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "kids": 318
+   "kids": 314
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "prada": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 10,
-   "men": 7,
-   "other": 573,
+   "men": 2,
+   "other": 575,
    "women": 2
   },
   "via": "sitemap",
@@ -6930,7 +6951,7 @@
  },
  "simonetta": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
    "kids": 594
   },
@@ -6939,10 +6960,11 @@
  },
  "prenatal": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-16",
   "counts": {
-   "women": 1,
-   "kids": 2
+   "kids": 592,
+   "men": 4,
+   "women": 3
   },
   "via": "sitemap",
   "kidsCollections": []
