@@ -3585,19 +3585,19 @@
  },
  "next": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "jojo-maman-bebe": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "frugi": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 768
+   "kids": 552
   },
   "via": "shopify",
   "kidsCollections": [
@@ -3698,28 +3698,28 @@
  },
  "liberty-london": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "other": 219
+   "other": 215
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "cath-kidston": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "laura-ashley": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "marks-spencer": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 3,
+   "kids": 5,
    "home": 400
   },
   "via": "sitemap",
@@ -3727,10 +3727,10 @@
  },
  "boden": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 104,
-   "women": 98,
+   "kids": 86,
+   "women": 80,
    "other": 1
   },
   "via": "sitemap",
@@ -3738,10 +3738,10 @@
  },
  "monsoon": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 377,
-   "women": 199,
+   "kids": 391,
+   "women": 185,
    "other": 24
   },
   "via": "sitemap",
@@ -3763,25 +3763,25 @@
  },
  "reiss": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "ted-baker": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "men": 845,
-   "women": 437
+   "men": 871,
+   "women": 442
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "burberry": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 94,
-   "men": 131,
+   "men": 130,
    "women": 186
   },
   "via": "sitemap",
@@ -3789,7 +3789,7 @@
  },
  "jigsaw": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "women": 1500,
    "other": 2,
@@ -3800,41 +3800,39 @@
  },
  "primark": {
   "status": "catalogue",
-  "checked": "2026-12-09",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 148,
-   "men": 51,
-   "women": 118,
-   "home": 29,
-   "other": 27
+   "kids": 166,
+   "women": 109,
+   "men": 44,
+   "home": 33,
+   "other": 20
   },
   "via": "sitemap",
-  "kidsCollections": [],
-  "stale": true,
-  "lastError": "site blocks automatic reading or has no readable product list"
+  "kidsCollections": []
  },
  "joules": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "white-stuff": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 3,
    "women": 3,
-   "other": 265
+   "other": 263
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "vivienne-westwood": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "men": 201,
-   "women": 204,
+   "men": 199,
+   "women": 202,
    "other": 88
   },
   "via": "sitemap",
@@ -3842,12 +3840,12 @@
  },
  "fatface": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "whistles": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 2,
    "women": 560
@@ -3857,15 +3855,15 @@
  },
  "seasalt-cornwall": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site asks not to be read automatically (robots.txt)"
  },
  "rixo": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "women": 796,
-   "kids": 9
+   "women": 825,
+   "kids": 10
   },
   "via": "shopify",
   "kidsCollections": []
@@ -3886,17 +3884,17 @@
  },
  "hush": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "me-and-em": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lucy-and-yak": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "women": 264
   },
@@ -3905,9 +3903,9 @@
  },
  "never-fully-dressed": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "women": 839,
+   "women": 844,
    "kids": 9
   },
   "via": "shopify",
@@ -3917,37 +3915,36 @@
  },
  "damson-madder": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "women": 807
+   "women": 727
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "lilly-and-sid": {
   "status": "unreachable",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site did not respond"
  },
  "toast": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "women": 743,
-   "home": 318,
-   "men": 280,
-   "other": 23,
-   "kids": 1
+   "men": 323,
+   "women": 801,
+   "home": 291,
+   "other": 23
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "scamp-and-dude": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "women": 700,
-   "other": 23,
+   "women": 703,
+   "other": 21,
    "men": 9,
    "kids": 123
   },
@@ -3981,11 +3978,10 @@
  },
  "marie-chantal": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 295,
-   "men": 3,
-   "women": 1
+   "kids": 291,
+   "men": 2
   },
   "via": "shopify",
   "kidsCollections": [
@@ -4033,14 +4029,14 @@
  },
  "the-white-company": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "rachel-riley": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 781
+   "kids": 796
   },
   "via": "shopify",
   "kidsCollections": [
@@ -4338,14 +4334,14 @@
  },
  "tobias-and-the-bear": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "rockahula-kids": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 338,
+   "kids": 460,
    "men": 1
   },
   "via": "shopify",
@@ -4355,7 +4351,7 @@
  },
  "hobbs": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "women": 595
   },
@@ -4364,16 +4360,16 @@
  },
  "percival": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "men": 960
+   "men": 959
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "trotters": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 1200,
    "men": 1,
@@ -4460,30 +4456,30 @@
  },
  "oliver-spencer": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "men": 520
+   "men": 521
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "allsaints": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 47,
-   "men": 173,
-   "women": 157
+   "kids": 48,
+   "women": 177,
+   "men": 177
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "folk": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "men": 1000,
-   "women": 357,
+   "women": 356,
    "other": 8
   },
   "via": "shopify",
@@ -4491,11 +4487,11 @@
  },
  "sunspel": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "men": 952,
-   "kids": 4,
-   "women": 115,
+   "men": 1000,
+   "kids": 20,
+   "women": 425,
    "other": 1
   },
   "via": "shopify",
@@ -4505,7 +4501,7 @@
  },
  "phase-eight": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "women": 600
   },
