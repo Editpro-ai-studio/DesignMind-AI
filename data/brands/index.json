@@ -8903,12 +8903,12 @@
  },
  "honayda": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "redtag": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "other": 8
   },
@@ -8924,11 +8924,13 @@
    "men": 94
   },
   "via": "sitemap",
-  "kidsCollections": []
+  "kidsCollections": [],
+  "stale": true,
+  "lastError": "site blocks automatic reading or has no readable product list"
  },
  "arwa-al-banawi": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "women": 23
   },
@@ -8937,31 +8939,31 @@
  },
  "lomar": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "men": 190
+   "men": 195
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "ashi-studio": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "leem": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hindamme": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "toby": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "men": 341,
    "women": 3,
@@ -8972,12 +8974,12 @@
  },
  "mothercare-ksa": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "max-fashion-ksa": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "babyshop-ksa": {
@@ -8989,21 +8991,23 @@
    "women": 153
   },
   "via": "sitemap",
-  "kidsCollections": []
+  "kidsCollections": [],
+  "stale": true,
+  "lastError": "site blocks automatic reading or has no readable product list"
  },
  "nice-things": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 12,
-   "women": 568
+   "kids": 14,
+   "women": 576
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "femi9": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 56,
    "women": 441
