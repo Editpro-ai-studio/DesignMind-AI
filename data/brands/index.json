@@ -3250,42 +3250,42 @@
  },
  "modanisa": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "koton": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 177,
-   "men": 90,
+   "kids": 175,
+   "men": 84,
    "women": 299,
-   "other": 34
+   "other": 42
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "vakko": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "ebebek": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "beymen": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mavi": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "men": 102,
-   "women": 77,
+   "men": 106,
+   "women": 112,
    "other": 1
   },
   "via": "sitemap",
@@ -3293,7 +3293,7 @@
  },
  "machka": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lc-waikiki": {
@@ -3312,12 +3312,12 @@
  },
  "twist": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "collezione": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "other": 600,
    "women": 3
@@ -3327,12 +3327,12 @@
  },
  "network": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "armine": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "women": 19
   },
@@ -3341,7 +3341,7 @@
  },
  "kayra": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 81,
    "men": 53,
@@ -3352,19 +3352,19 @@
  },
  "defacto": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 153,
-   "men": 204,
-   "women": 216,
-   "other": 27
+   "kids": 150,
+   "men": 200,
+   "women": 225,
+   "other": 25
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "ipekyol": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "women": 600
   },
@@ -3373,28 +3373,28 @@
  },
  "bigdart": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "women": 584,
-   "men": 12
+   "men": 12,
+   "women": 564
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "setre": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 94,
-   "women": 505,
-   "men": 1
+   "women": 500,
+   "men": 6
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "sefamerve": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 44,
    "men": 1,
@@ -3405,19 +3405,19 @@
  },
  "penti": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 54,
-   "women": 55,
-   "other": 39,
-   "men": 120
+   "kids": 50,
+   "men": 116,
+   "women": 53,
+   "other": 40
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "aker": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 9,
    "women": 591
@@ -3427,7 +3427,7 @@
  },
  "kigl": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "men": 1000,
    "kids": 28
@@ -3437,7 +3437,7 @@
  },
  "lela": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 144,
    "men": 152,
@@ -3461,32 +3461,32 @@
  },
  "mudo": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 33,
-   "men": 194,
-   "women": 190,
-   "other": 7,
-   "home": 176
+   "kids": 25,
+   "men": 192,
+   "women": 204,
+   "home": 164,
+   "other": 15
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "panco": {
   "status": "error",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "Invalid URL"
  },
  "nebbati": {
   "status": "unreachable",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site did not respond"
  },
  "joker": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 710
+   "kids": 699
   },
   "via": "shopify",
   "kidsCollections": [
@@ -3502,47 +3502,47 @@
    "Bebek Göz Hijyen Mendilleri",
    "Bebek Oyuncakları",
    "Body & Paketli Body",
+   "İkiz Bebek Arabaları",
    "Kabin Boy Bebek Arabaları",
    "Kangurular",
    "Portbebeli Bebek Arabaları (Baby Wellness)",
    "Travel Sistem Bebek Arabaları",
    "Tulum ve Pijama",
-   "Yenidoğan Bebek Hastane Çıkışı",
    "Yenidoğan Bebek Çocuk Giyim",
-   "İkiz Bebek Arabaları"
+   "Yenidoğan Bebek Hastane Çıkışı"
   ]
  },
  "sarar": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "men": 1000,
-   "women": 944,
+   "women": 975,
    "other": 600,
-   "kids": 4
+   "kids": 6
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "madame-coco": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "damat-tween": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 295,
+   "kids": 278,
    "women": 7,
-   "men": 278
+   "men": 274
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "loft": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "men": 300,
    "women": 299
@@ -3552,7 +3552,7 @@
  },
  "avva": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 20,
    "men": 580
@@ -3562,11 +3562,11 @@
  },
  "english-home": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 5,
+   "kids": 4,
    "men": 2,
-   "women": 1,
+   "women": 2,
    "home": 400
   },
   "via": "sitemap",
@@ -3574,11 +3574,11 @@
  },
  "altnyldz-classics": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 10,
-   "men": 208,
-   "women": 152
+   "kids": 15,
+   "men": 195,
+   "women": 179
   },
   "via": "sitemap",
   "kidsCollections": []
