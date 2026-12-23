@@ -8590,7 +8590,7 @@
  },
  "mothercare-ae": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "max-fashion": {
@@ -8609,7 +8609,7 @@
  },
  "splash": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "babyshop": {
@@ -8621,19 +8621,21 @@
    "women": 130
   },
   "via": "sitemap",
-  "kidsCollections": []
+  "kidsCollections": [],
+  "stale": true,
+  "lastError": "site blocks automatic reading or has no readable product list"
  },
  "ounass": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lifestyle": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 1110,
-   "men": 655,
+   "kids": 1081,
+   "men": 827,
    "women": 1500,
    "other": 95
   },
@@ -8674,12 +8676,12 @@
  },
  "r-and-b": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "brands-for-less": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "centrepoint-uae": {
@@ -8692,13 +8694,15 @@
    "other": 1
   },
   "via": "sitemap",
-  "kidsCollections": []
+  "kidsCollections": [],
+  "stale": true,
+  "lastError": "site blocks automatic reading or has no readable product list"
  },
  "bouguessa": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "women": 413,
+   "women": 414,
    "kids": 9
   },
   "via": "shopify",
@@ -8706,24 +8710,24 @@
  },
  "dar-sara": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 18,
-   "women": 174
+   "women": 150
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "home-centre": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "taller-marmo": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "women": 464,
+   "women": 468,
    "kids": 5
   },
   "via": "shopify",
@@ -8731,17 +8735,17 @@
  },
  "bambah": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
-   "kids": 81,
-   "women": 1037
+   "women": 1080,
+   "kids": 87
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "the-giving-movement": {
   "status": "catalogue",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "counts": {
    "kids": 313,
    "men": 291,
@@ -8816,7 +8820,6 @@
    "KIDS HOODIES & JACKETS",
    "KIDS HOODIES & SWEATSHIRTS",
    "KIDS ICONIC 24/7",
-   "KIDS ISLAND EASE",
    "KIDS JACKETS",
    "KIDS KNITWEAR",
    "KIDS LEGGINGS",
@@ -8824,7 +8827,6 @@
    "KIDS MATCHING SETS",
    "KIDS MOVE MODE",
    "KIDS NEW SEASON",
-   "KIDS PASTEL GELATO",
    "KIDS PREMIUM GIFTING",
    "KIDS PRIDE OF SAUDI",
    "KIDS RAMADAN EDIT",
@@ -8865,6 +8867,7 @@
    "KIDS SHORTS",
    "KIDS SITEWIDE EXTRA20",
    "KIDS SLEEPWEAR",
+   "KIDS SPECIAL OFFERS",
    "KIDS SPECIAL PRICES",
    "KIDS SPRING LOUNGING",
    "KIDS STREET PRINT",
@@ -8895,7 +8898,7 @@
  },
  "namshi": {
   "status": "website",
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "honayda": {
