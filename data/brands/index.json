@@ -9071,27 +9071,24 @@
  },
  "shushu-tong": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "shein": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "women": 137,
-   "home": 11,
-   "kids": 170,
-   "men": 128,
-   "other": 117
+   "kids": 140,
+   "home": 400
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "peacebird": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "women": 1273,
+   "women": 1311,
    "men": 1000,
    "kids": 1,
    "other": 1
@@ -9101,7 +9098,7 @@
  },
  "commense": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "women": 1500
   },
@@ -9110,19 +9107,19 @@
  },
  "li-ning": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "semir": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "urban-revivo": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "men": 282,
+   "men": 292,
    "women": 1500,
    "other": 7,
    "kids": 1
@@ -9132,15 +9129,15 @@
  },
  "icicle": {
   "status": "error",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "Invalid URL"
  },
  "jnby": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "other": 6,
-   "women": 1500
+   "women": 1500,
+   "other": 6
   },
   "via": "shopify",
   "kidsCollections": [
@@ -9209,12 +9206,12 @@
  },
  "angel-chen": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mo-and-co": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "women": 1500
   },
@@ -9223,10 +9220,10 @@
  },
  "feng-chen-wang": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "men": 268,
-   "women": 114,
+   "men": 278,
+   "women": 117,
    "other": 13
   },
   "via": "shopify",
@@ -9234,26 +9231,26 @@
  },
  "ms-min": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "shiatzy-chen": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "uma-wang": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bosideng": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "men": 164,
+   "men": 163,
    "kids": 18,
-   "women": 155,
+   "women": 154,
    "other": 4
   },
   "via": "shopify",
@@ -9278,30 +9275,30 @@
  },
  "cider": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 5,
    "men": 1,
-   "women": 245
+   "women": 112
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "balabala": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 206
+   "kids": 246
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "halara": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 9,
-   "women": 189
+   "women": 195
   },
   "via": "sitemap",
   "kidsCollections": []
