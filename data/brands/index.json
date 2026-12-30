@@ -4533,17 +4533,17 @@
  },
  "carters": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hanna-andersson": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "primary": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 1200,
    "women": 70
@@ -4849,17 +4849,17 @@
  },
  "oshkosh-b-gosh": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "the-children-s-place": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "tea-collection": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 1200,
    "women": 1
@@ -4923,16 +4923,16 @@
  },
  "janie-and-jack": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "kyte-baby": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 1200,
-   "women": 460,
-   "men": 92
+   "women": 421,
+   "men": 65
   },
   "via": "shopify",
   "kidsCollections": [
@@ -5060,16 +5060,16 @@
  },
  "rylee-and-cru": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "posh-peanut": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 1200,
-   "women": 254,
-   "men": 37
+   "women": 236,
+   "men": 32
   },
   "via": "shopify",
   "kidsCollections": [
@@ -5237,9 +5237,9 @@
  },
  "burt-s-bees-baby": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 658,
+   "kids": 657,
    "men": 12,
    "women": 17
   },
@@ -5352,11 +5352,11 @@
  },
  "little-sleepies": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 1200,
-   "men": 125,
-   "women": 201
+   "men": 116,
+   "women": 190
   },
   "via": "shopify",
   "kidsCollections": [
@@ -5410,10 +5410,8 @@
    "lunaluxe_tag:bluey-toddler-kid",
    "lunaluxe_tag:dc-justice-league-baby",
    "lunaluxe_tag:dc-justice-league-toddler-kid",
-   "lunaluxe_tag:disney-baby",
-   "lunaluxe_tag:disney-toddler-kid",
+   "lunaluxe_tag:disney",
    "lunaluxe_tag:harry-potter-baby",
-   "lunaluxe_tag:harry-potter-toddler-kid",
    "lunaluxe_tag:marvel-baby",
    "lunaluxe_tag:marvel-toddler-kid",
    "lunaluxe_tag:star-wars-baby",
@@ -5444,9 +5442,9 @@
  },
  "pink-chicken": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 697,
+   "kids": 690,
    "women": 62,
    "other": 56
   },
@@ -5468,7 +5466,6 @@
    "Baby Books and Stuffies",
    "Baby Bow Headband",
    "Baby Boy",
-   "Baby Boy Bodysuit",
    "Baby Boy Coop Kids",
    "Baby Boy Jumpers",
    "Baby Boy Jumpers",
@@ -5491,6 +5488,7 @@
    "Baby Boys Riley Jumper Collection",
    "Baby Boys Sale",
    "Baby Boys Swim Trunk Collection",
+   "Baby Boys Swim Trunk Full Price Siblings",
    "Baby Bubble Pant Collection",
    "Baby City Bamboo Romper Collection",
    "Baby Coop Sale",
@@ -5500,7 +5498,6 @@
    "Baby Gifting",
    "Baby Gifting - Accessories & More",
    "Baby Girl",
-   "Baby Girl Bodysuit",
    "Baby Girl Coop Kids",
    "Baby Girl Jumpers",
    "Baby Girl Pajamas",
@@ -5514,6 +5511,7 @@
    "Baby Girls Arden Suit Collection",
    "Baby Girls Brooke Dress Set Collection",
    "Baby Girls Connie Sweater",
+   "Baby Girls Constance Sweater Full Price Siblings",
    "Baby Girls Dawson 2-PC Set Collection",
    "Baby Girls Elsie Bubble Collection",
    "Baby Girls Harper Dress Set Collection",
@@ -5570,7 +5568,6 @@
    "Baby Zip Romper Collection",
    "Baby's First",
    "Baby's First Bamboo Romper Collection",
-   "Baby's First Holiday",
    "Baby's Softest Styles",
    "BBM Kids Bamboo PJ Set Collection",
    "Boy's Holiday Separates",
@@ -5609,6 +5606,7 @@
    "Boys Swim",
    "Boys Swim '26",
    "Boys Swim Trunk Collection",
+   "Boys Swim Trunk Full Price Siblings",
    "Boys Tops",
    "Boys Varsity Zip Sweaters",
    "Boys' Books and Stuffies",
@@ -5670,6 +5668,7 @@
    "Girls Autumn Dress Collection",
    "Girls Ava Dress Collection",
    "Girls Ava Top Collection",
+   "Girls Ava Top Full Price Siblings",
    "Girls Back to School",
    "Girls Bailey Ruffle Pant",
    "Girls Bamboo Pajamas",
@@ -5735,6 +5734,7 @@
    "Girls Palmer Tankini Collection",
    "Girls Peachy Dress Collection",
    "Girls Rachel Suit Collection",
+   "Girls Rachel Suit Full Price Siblings",
    "Girls Rafa Reversible Raincoat Collection",
    "girls raphaela dress collection",
    "Girls Rash Guard Set Collection",
@@ -5743,6 +5743,7 @@
    "Girls Resort '25",
    "Girls Reversible Riley Jacket Collection",
    "Girls Roey 2-PC Set Collection",
+   "Girls Roey Short Full Price Siblings",
    "Girls Ruffle Pete Puffer Collection",
    "Girls Ruth Jacket Collection",
    "Girls Sadie Sweater Collection",
@@ -5803,6 +5804,7 @@
    "MD Girls Jennifer Dress",
    "MD Girls Stevie Dress",
    "MD Girls Tia Dress",
+   "Mini Melissa Flip Flop Air Flow Kids Full Price Siblings",
    "New Coop Kids by Pink Chicken",
    "New Coop Kids!",
    "Newborn Gifts"
@@ -5810,24 +5812,24 @@
  },
  "ralph-lauren": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "tommy-hilfiger": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "anthropologie": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mabel-and-honey": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 624
+   "kids": 623
   },
   "via": "shopify",
   "kidsCollections": [
@@ -5862,32 +5864,32 @@
  },
  "free-people": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "urban-outfitters": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "gap": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "women": 236,
-   "other": 39,
-   "kids": 178,
-   "men": 144
+   "women": 239,
+   "other": 38,
+   "kids": 179,
+   "men": 141
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "old-navy": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 143,
-   "men": 206,
+   "kids": 146,
+   "men": 202,
    "women": 222,
    "other": 29
   },
@@ -5896,61 +5898,61 @@
  },
  "j-crew": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 191,
-   "men": 193,
-   "women": 210
+   "kids": 187,
+   "men": 189,
+   "women": 206
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "abercrombie-and-fitch": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 244,
-   "men": 56,
-   "women": 71,
-   "other": 222
+   "kids": 238,
+   "men": 61,
+   "women": 68,
+   "other": 225
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "reformation": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 11,
-   "women": 579
+   "kids": 8,
+   "women": 567
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "lululemon": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 16,
-   "men": 193,
-   "women": 196,
-   "other": 195
+   "men": 195,
+   "women": 195,
+   "other": 194
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "monica-and-andy": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 541
+   "kids": 539
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "everlane": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "men": 1000,
    "women": 1500,
@@ -5962,11 +5964,11 @@
  },
  "faherty": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 1008,
    "men": 1000,
-   "women": 65,
+   "kids": 1005,
+   "women": 72,
    "other": 74
   },
   "via": "shopify",
@@ -5976,6 +5978,7 @@
    "Kids Sweaters",
    "Kids' Bottoms",
    "Kids' Resort Collection",
+   "Kids' Sale",
    "Kids' Shirts",
    "Kids' Sweatshirts",
    "Kids' Tees & Polos",
@@ -5986,22 +5989,22 @@
  },
  "banana-republic": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 12,
    "men": 270,
-   "women": 252,
-   "other": 64
+   "women": 253,
+   "other": 63
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "rails": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "women": 1182,
-   "men": 292,
+   "men": 274,
    "other": 160,
    "kids": 3
   },
@@ -6010,26 +6013,26 @@
  },
  "tory-burch": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "american-eagle": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 111,
-   "men": 163,
-   "women": 163,
-   "other": 163
+   "kids": 104,
+   "men": 166,
+   "women": 165,
+   "other": 165
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "diane-von-furstenberg": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "women": 539,
+   "women": 560,
    "kids": 7
   },
   "via": "shopify",
@@ -6039,7 +6042,7 @@
  },
  "staud": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "women": 1500
   },
@@ -6048,10 +6051,10 @@
  },
  "christy-dawn": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 13,
-   "women": 499,
+   "women": 443,
    "men": 5
   },
   "via": "shopify",
@@ -6065,7 +6068,7 @@
  },
  "doen": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "other": 600,
    "kids": 29
@@ -6077,7 +6080,7 @@
  },
  "hill-house-home": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 212,
    "other": 600,
@@ -6147,17 +6150,17 @@
  },
  "todd-snyder": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "loveshackfancy": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
+   "kids": 678,
+   "women": 429,
    "other": 600,
-   "kids": 624,
-   "women": 442,
-   "men": 8
+   "men": 12
   },
   "via": "shopify",
   "kidsCollections": [
@@ -6200,7 +6203,7 @@
  },
  "alice-and-olivia": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "women": 1500,
    "kids": 10
@@ -6210,16 +6213,16 @@
  },
  "kate-spade": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "madewell": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 3,
-   "men": 298,
-   "women": 296,
+   "men": 296,
+   "women": 295,
    "other": 2
   },
   "via": "sitemap",
@@ -6227,7 +6230,7 @@
  },
  "taylor-stitch": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "men": 1000,
    "kids": 5,
@@ -6238,16 +6241,16 @@
  },
  "buck-mason": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "other": 302
+   "other": 304
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "lilly-pulitzer": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 156,
    "men": 14,
