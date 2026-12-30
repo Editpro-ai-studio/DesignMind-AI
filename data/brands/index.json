@@ -8957,12 +8957,12 @@
  },
  "honayda": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "redtag": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "other": 8
   },
@@ -8984,7 +8984,7 @@
  },
  "arwa-al-banawi": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "women": 23
   },
@@ -8993,31 +8993,31 @@
  },
  "lomar": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "men": 195
+   "men": 196
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "ashi-studio": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "leem": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "hindamme": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "toby": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "men": 341,
    "women": 3,
@@ -9028,12 +9028,12 @@
  },
  "mothercare-ksa": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "max-fashion-ksa": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "babyshop-ksa": {
@@ -9051,9 +9051,9 @@
  },
  "nice-things": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 14,
+   "kids": 16,
    "women": 576
   },
   "via": "sitemap",
@@ -9061,10 +9061,10 @@
  },
  "femi9": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 56,
-   "women": 441
+   "women": 429
   },
   "via": "sitemap",
   "kidsCollections": []
