@@ -9305,74 +9305,74 @@
  },
  "mango": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "zara": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "neck-and-neck": {
   "status": "unreachable",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site did not respond"
  },
  "massimo-dutti": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bershka": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "pull-and-bear": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "stradivarius": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "oysho": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "lefties": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "zara-home": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "bimba-y-lola": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mayoral": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "sfera": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "tuc-tuc": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 1200
+   "kids": 1090
   },
   "via": "shopify",
   "kidsCollections": [
@@ -9468,6 +9468,9 @@
    "Rebajas pantalones Bebé niño",
    "Rebajas pantalones y bermudas Niño",
    "Rebajas peleles bebé niño",
+   "Rebajas ropa bebé niño",
+   "Rebajas ropa bebés y niños",
+   "Rebajas ropa niño",
    "Rebajas sudaderas Bebé niño",
    "Rebajas sudaderas Niño",
    "Remate 50% niño",
@@ -9487,12 +9490,12 @@
  },
  "springfield": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "paloma-wool": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "other": 600,
    "women": 53,
@@ -9505,10 +9508,10 @@
  },
  "ecoalf": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "men": 610,
-   "women": 117,
+   "men": 611,
+   "women": 116,
    "other": 8
   },
   "via": "shopify",
@@ -9554,7 +9557,7 @@
  },
  "laagam": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "women": 334
   },
@@ -9563,10 +9566,10 @@
  },
  "bobo-choses": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 1026,
-   "women": 176,
+   "kids": 1195,
+   "women": 239,
    "other": 600
   },
   "via": "shopify",
@@ -9661,7 +9664,7 @@
  },
  "the-animals-observatory": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 263,
    "women": 11
@@ -9696,17 +9699,17 @@
  },
  "gocco": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "nanos": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "loewe": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "pili-carrera": {
@@ -9722,7 +9725,7 @@
  },
  "paz-rodriguez": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 1200
   },
@@ -9769,9 +9772,9 @@
  },
  "la-coqueta": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 783,
+   "kids": 794,
    "women": 13
   },
   "via": "shopify",
@@ -9807,7 +9810,6 @@
    "Baby Shorts & Trousers",
    "Baby Sleepsuits & Body Vests",
    "Baby T-shirts & Tops",
-   "Baby's First Christmas",
    "Boy Clothing (Aged 4-6 Years)",
    "Boy Clothing (Aged 7-10 Years)",
    "Boys Accessories",
@@ -9828,7 +9830,6 @@
    "Boys Shoes & Footwear",
    "Boys Shorts & Trousers",
    "Boys Socks & Tights",
-   "Boys’ Christmas Outfits",
    "Children Clothing (Aged 4-6 Years)",
    "Children Clothing (Aged 7-10 Years)",
    "Children's Coats & Jackets",
@@ -9870,10 +9871,6 @@
    "Girls Trousers & Playsuits",
    "Girls White Dresses",
    "Girls Yellow Dresses",
-   "Girls' Christmas Outfits",
-   "Kids Christmas Knits",
-   "Kids Christmas Outfits",
-   "Kids Christmas Warm Clothing",
    "Kids Knee High Socks",
    "Knitted Baby Clothes",
    "La Coqueta Baby & Toddler Clothing Sale",
@@ -9903,28 +9900,27 @@
  },
  "bonnet-a-pompon": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 342
+   "kids": 339
   },
   "via": "woocommerce",
   "kidsCollections": []
  },
  "desigual": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "other": 213,
-   "women": 309,
-   "men": 72,
-   "kids": 3
+   "women": 363,
+   "other": 191,
+   "men": 37
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "cortefiel": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 150,
    "men": 150,
@@ -9936,7 +9932,7 @@
  },
  "adolfo-dominguez": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "men": 14,
    "women": 32,
@@ -9947,7 +9943,7 @@
  },
  "boboli": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 592
   },
