@@ -10181,39 +10181,39 @@
  },
  "hm": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "zara-global": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "marimekko": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "adidas": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "farm-rio": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "other": 600,
-   "women": 4,
    "men": 15,
-   "kids": 1
+   "kids": 1,
+   "women": 1
   },
   "via": "shopify",
   "kidsCollections": []
  },
  "johanna-ortiz": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "women": 801
   },
@@ -10222,9 +10222,9 @@
  },
  "lemlem": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "other": 559,
+   "other": 560,
    "men": 6,
    "kids": 6,
    "women": 17
@@ -10236,9 +10236,9 @@
  },
  "faithfull-the-brand": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "women": 825,
+   "women": 797,
    "kids": 8
   },
   "via": "shopify",
@@ -10246,12 +10246,12 @@
  },
  "realisation-par": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "spell": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "women": 560,
    "kids": 3
@@ -10261,15 +10261,15 @@
  },
  "nike": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "aje": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "women": 1500,
-   "kids": 49
+   "kids": 50
   },
   "via": "shopify",
   "kidsCollections": [
@@ -10279,51 +10279,51 @@
  },
  "uniqlo-global": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "cos": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "and-other-stories": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "levi-s": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "acne-studios": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "arket": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "puma": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "cotton-on": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "liewood": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 530,
+   "home": 72,
    "other": 600,
-   "home": 72
+   "kids": 525
   },
   "via": "shopify",
   "kidsCollections": [
@@ -10342,12 +10342,12 @@
  },
  "konges-sljd": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "ganni": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 22,
    "women": 526
@@ -10357,17 +10357,17 @@
  },
  "lindex": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "polarn-o-pyret": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "jamie-kay": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 1200,
    "women": 8
@@ -10565,7 +10565,6 @@
    "Lola Collection - Girls Look 3",
    "Lola Collection - Girls Look 4",
    "Lola Collection - Girls Look 5",
-   "Lottie Collection - Boys",
    "Lottie Collection - Girls",
    "Meredith Collection - Boys Look 1",
    "Meredith Collection - Boys Look 2",
@@ -10574,26 +10573,25 @@
    "Meredith Collection - Girls Look 2",
    "Meredith Collection - Girls Look 3",
    "Merino Kids Sleeping Bags",
-   "New - Baby",
-   "New Arrivals - Baby"
+   "New - Baby"
   ]
  },
  "quincy-mae": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "mothercare": {
   "status": "website",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "reason": "site blocks automatic reading or has no readable product list"
  },
  "nununu": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 975,
-   "women": 20,
+   "kids": 966,
+   "women": 19,
    "men": 13
   },
   "via": "shopify",
@@ -10656,7 +10654,7 @@
  },
  "wolf-and-rita": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 897
   },
@@ -10668,7 +10666,7 @@
  },
  "molo": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 314
   },
@@ -10677,7 +10675,7 @@
  },
  "mini-rodini": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 1023
   },
@@ -10739,20 +10737,20 @@
  },
  "name-it": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 546
+   "kids": 518
   },
   "via": "sitemap",
   "kidsCollections": []
  },
  "stella-mccartney": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
    "kids": 199,
    "men": 4,
-   "women": 199,
+   "women": 197,
    "other": 198
   },
   "via": "sitemap",
@@ -10760,9 +10758,9 @@
  },
  "zimmermann": {
   "status": "catalogue",
-  "checked": "2026-12-23",
+  "checked": "2026-12-30",
   "counts": {
-   "kids": 280,
+   "kids": 278,
    "men": 42,
    "other": 278
   },
